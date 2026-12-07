@@ -1,0 +1,3575 @@
+{
+  "schema": 1,
+  "orbit": "https://orbit.azrty.com",
+  "project": "MOMO",
+  "items": {
+    "epic/momo-01-foundation": {
+      "key": "MOMO-1",
+      "id": "2a64a76b-60ca-4a14-a021-1ecceb3f212c",
+      "sourceSha256": "68bda7e8fa23c0e42569ccc67514bb99fc48a2a054ad9af6cc581c002c230635",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:53Z"
+    },
+    "epic/momo-02-generator": {
+      "key": "MOMO-2",
+      "id": "ab034ab3-f038-45b0-8161-27efb8eae493",
+      "sourceSha256": "bf721b226ec07cee792e57521dd5593ce9894b43431527a025406f33535094d4",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:54Z"
+    },
+    "epic/momo-03-drivers-postgresql": {
+      "key": "MOMO-3",
+      "id": "f6d2a7e6-7973-4183-a7f8-a307f957cc08",
+      "sourceSha256": "fc439c17d77999ce0d701efcda39b8ca59c23e3d0bdc10852c08e0befde5bab4",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:54Z"
+    },
+    "epic/momo-03-drivers-sqlite": {
+      "key": "MOMO-4",
+      "id": "df6f5fb7-8396-4b2d-bbeb-efb2c0ba07f6",
+      "sourceSha256": "1fca4de0f332129d722507e2d585f178a60b3c6411dd51768ee94ac96a1f80cd",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:54Z"
+    },
+    "epic/momo-04-migrations-core-postgresql": {
+      "key": "MOMO-5",
+      "id": "ea5f82f5-2ab8-4c48-8504-2983cc8c9747",
+      "sourceSha256": "f6c180ce1d209ce5a45b84d57f2543c5bdcd9c6e54c0ce34a130cbc10878ed2a",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:54Z"
+    },
+    "epic/momo-04-migrations-sqlite": {
+      "key": "MOMO-6",
+      "id": "0a3957fd-3318-47bc-bfb8-da9bb079026b",
+      "sourceSha256": "c55f4ae86b3a5d6e485205043bacad144f4b0eb0ffa28d5d4b3c8d81d2cfee30",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:54Z"
+    },
+    "epic/momo-05-writes-queries": {
+      "key": "MOMO-7",
+      "id": "76bf97c9-287e-4406-abfe-00ef326c9a1f",
+      "sourceSha256": "c76ad11b10dfd8ddbfce62da05aa094a36f81f06ecfdb5c6a7723e9614d12060",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:54Z"
+    },
+    "epic/momo-06-relations": {
+      "key": "MOMO-8",
+      "id": "b8247913-8e45-4356-a86e-4796eb33fb90",
+      "sourceSha256": "389446ef93dfad9058fe4a6e08573b4b8ae5f47ec64ae381111717346e878ce4",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:54Z"
+    },
+    "epic/momo-07-vectors-pgvector": {
+      "key": "MOMO-9",
+      "id": "91a31efa-a15a-49c4-85b1-588b84753be2",
+      "sourceSha256": "64ab1fe451586df7e4fa07048d706fcc7018f5882c2d84c574a4f36aaef7141a",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:55Z"
+    },
+    "epic/momo-07-vectors-sqlite-vec": {
+      "key": "MOMO-10",
+      "id": "e994679d-9d73-44cb-a3d5-a40287dc0426",
+      "sourceSha256": "53ed80c0294fdf7ab6a2e3c69a152641f9005b91e45162cb8b8d51a4f082b94b",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:55Z"
+    },
+    "epic/momo-08-mysql": {
+      "key": "MOMO-11",
+      "id": "5c554ebe-d754-40d5-b1b7-10813f1e4589",
+      "sourceSha256": "f040c6dd9332b70bd300d50c3c20ef6b9f839cabb6c416db252694a4ac663232",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:55Z"
+    },
+    "epic/momo-09-observability-testing": {
+      "key": "MOMO-13",
+      "id": "0d8481d0-0c1d-4789-abea-649d5fe881e3",
+      "sourceSha256": "cdac5c2a3b0b4aa60997ca419ca1c1a53abbca7c3ea5bdc19f8e144f24ab3a9f",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:55Z"
+    },
+    "epic/momo-09-observability-testing-sqlite": {
+      "key": "MOMO-12",
+      "id": "6374868a-1fd0-43cb-9ad2-927252ca7f31",
+      "sourceSha256": "9015ade86a99722cf9f203488d4f9c4a396948c72f21741b879a56c9b3f12f07",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:55Z"
+    },
+    "epic/momo-10-ecosystem-generators": {
+      "key": "MOMO-14",
+      "id": "8c9b1466-a6e2-4168-a0c3-4eecf3773e69",
+      "sourceSha256": "cc0c2478425dec42e8ec4e89a297ac842a0e132d30e650063ca6f71b243a826a",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:55Z"
+    },
+    "epic/momo-11-adoption": {
+      "key": "MOMO-15",
+      "id": "69adfb4b-dab1-424d-9c60-a00d2f4ebe6e",
+      "sourceSha256": "017c903b7e76bd46f2efa41848ff1b3f9a366a90bd351294c18447cbc6efd104",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:56Z"
+    },
+    "epic/momo-12-performance": {
+      "key": "MOMO-16",
+      "id": "046368b5-2d62-4585-9073-5d66be9a2e40",
+      "sourceSha256": "f349a11572e2d3ab6b3c6adbf90a515aaea79c31f818c471af2f43568bb9f06e",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:56Z"
+    },
+    "epic/momo-13-docs-release": {
+      "key": "MOMO-17",
+      "id": "1704fba7-0408-4693-825a-71d72bd68943",
+      "sourceSha256": "8e921fea714b23eafb139c70a86cb2a9705243990d89245f178f1faa38e9d457",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:56Z"
+    },
+    "epic/momo-14-structure-and-docs": {
+      "key": "MOMO-18",
+      "id": "e5f065f1-90d6-4b26-a187-79b778ad20d4",
+      "sourceSha256": "0a87f8e4ecbb4e871c3cfb9513ce9f0f997fa11901a8eef424793d3bb03409c0",
+      "state": "complete",
+      "done": ["create", "transitions", "milestone"],
+      "sentAt": "2026-12-07T07:44:56Z"
+    },
+    "milestone/m1-postgres-pgvector": {
+      "key": null,
+      "id": "cd442e0b-bf65-491a-a3db-0d9e4789d172",
+      "sourceSha256": "960c0db45d56dcb1725ee7103e287f10a7ee4d4a14ebbe55132876b7666ca302",
+      "state": "complete",
+      "done": ["create", "reached"],
+      "sentAt": "2026-12-07T07:44:53Z"
+    },
+    "milestone/m2-sqlite": {
+      "key": null,
+      "id": "6832c9f2-88e4-49f2-a959-c1019f3fcf7a",
+      "sourceSha256": "e3be0985b166909d258d577886f2c64d391518d5fb0385575744a9a378a3ad04",
+      "state": "complete",
+      "done": ["create", "reached"],
+      "sentAt": "2026-12-07T07:44:53Z"
+    },
+    "milestone/m3-mysql": {
+      "key": null,
+      "id": "2141de9b-a197-48d0-845e-27143f248d7f",
+      "sourceSha256": "dc63f8425baca36f072dca62fc500cc22c57b0c5dc0ab061848177e2c1fba804",
+      "state": "complete",
+      "done": ["create", "reached"],
+      "sentAt": "2026-12-07T07:44:53Z"
+    },
+    "milestone/m4-ecosystem": {
+      "key": null,
+      "id": "030c31a1-296a-486c-9891-78c5a6419a7d",
+      "sourceSha256": "310f9219aa3589b1d9e5376bcaf7206b0608bded01039021f2b94dc997fba007",
+      "state": "complete",
+      "done": ["create", "reached"],
+      "sentAt": "2026-12-07T07:44:53Z"
+    },
+    "plan/architecture-contract-archive": {
+      "key": null,
+      "id": "81bd3313-ff0d-406d-a6f9-0228ec0314ef",
+      "sourceSha256": "dff1105c587d219cdd998d3f366260dd73e208d0301631deec38fe30f38826c4",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:47Z"
+    },
+    "plan/fulltext-search": {
+      "key": null,
+      "id": "c5b1795f-0abb-471e-bec7-7faa9af0e2c5",
+      "sourceSha256": "f20bd50f6ca17bc8f394f963781ece21dc8424d906f131725d07b49239f29fb5",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:47Z"
+    },
+    "plan/momo-01-foundation": {
+      "key": null,
+      "id": "c3401c82-7c0f-40dd-96aa-3119083d9861",
+      "sourceSha256": "f5ea30859b64c5a515b37fe8b4c82e9b07c4ad464ebf9be6329a194ad3751b07",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:48Z"
+    },
+    "plan/momo-02-generator": {
+      "key": null,
+      "id": "56bf435e-f137-4b16-9e8d-864119736c96",
+      "sourceSha256": "7b6abedd429830e930f6175a671528e7b9151f367109ead244e2b648a977f624",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:49Z"
+    },
+    "plan/momo-03-drivers": {
+      "key": null,
+      "id": "de771012-8ca7-4794-a591-b227bcb5d784",
+      "sourceSha256": "856cea973da54152bd0222bec6594158369eb3e5405ad138dc943484f968a3f4",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:49Z"
+    },
+    "plan/momo-04-migrations": {
+      "key": null,
+      "id": "18a29b27-e28e-49c0-9594-1f6518a42679",
+      "sourceSha256": "3fc3cf039f5cad4e8b42861dc93c1477e945b4c0735b4a5ed2d3fa9f2551c19f",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:50Z"
+    },
+    "plan/momo-05-writes-queries": {
+      "key": null,
+      "id": "515e5bb8-8fdf-46fe-b80b-8841f21cffe1",
+      "sourceSha256": "ac1cebdc2d2b1acbdc41d3823bc38bcdba3c1042b511a290837fd877eeac7385",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:51Z"
+    },
+    "plan/momo-06-relations": {
+      "key": null,
+      "id": "c3ac83dc-4458-48dc-9464-08a1b1aa71ff",
+      "sourceSha256": "4b90ed65112b02201aed0e9b1c21bf4a8335c1eca186cab383b770bf1967f892",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:52Z"
+    },
+    "plan/momo-07-vectors": {
+      "key": null,
+      "id": "48223fd6-8c3f-4aaa-be82-21c3f2dfe299",
+      "sourceSha256": "a1070fba2ca6a633f70925570ccd01a16c515bfd0930a36a4293c966b726c13f",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:52Z"
+    },
+    "plan/momo-08-mysql": {
+      "key": null,
+      "id": "4a18112f-686b-497a-94f1-ed6b5004abba",
+      "sourceSha256": "8e9f58f2f7f1d5dd2e233dc6c96e5dceae74ddc49d987519ba7589f72d889c53",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:53Z"
+    },
+    "plan/momo-09-observability-testing": {
+      "key": null,
+      "id": "ccb8172f-7a5e-4a63-a76a-83c455e3c11a",
+      "sourceSha256": "c6feb4d995e5773ce60140b53a5e35c0b114ea19e7dfb92aa48998c66270deb8",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:53Z"
+    },
+    "plan/momo-10-ecosystem-generators": {
+      "key": null,
+      "id": "6189fdf8-99d5-40ca-970f-b082a4ea406b",
+      "sourceSha256": "a8ba94bd983665e76f4340ad7adf74e88841a4a5e4f1d17ff831c7b28446d2ae",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:54Z"
+    },
+    "plan/momo-11-adoption": {
+      "key": null,
+      "id": "1dddeef8-ca64-4c7e-a2bc-aed8f356a674",
+      "sourceSha256": "16a6508ad0a48969c18d47c7a4042c7ac47d3ea9aa3252148b6c565e922b1d6c",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:54Z"
+    },
+    "plan/momo-12-performance": {
+      "key": null,
+      "id": "d8ec407a-bc96-4997-9d33-9397cdafbd5b",
+      "sourceSha256": "5cd315196437146c8ed9195f106c9e21f734a6bef396cf39d914876d88691306",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:54Z"
+    },
+    "plan/momo-13-docs-release": {
+      "key": null,
+      "id": "28114604-338c-4d6e-b4dc-d4dbe805df89",
+      "sourceSha256": "fbde28079c1830445aaae4b24cf8a46b2f4bdde0a6ee40b767f44e4575d7b2ea",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:55Z"
+    },
+    "spec/fulltext-search": {
+      "key": null,
+      "id": "526ec45f-41d1-4511-a753-52751cb04d62",
+      "sourceSha256": "a4dd770f3bc1fdca79d400f0212229b3186624270f3227cfbdd85d9dc3ad3aa7",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:46Z"
+    },
+    "spec/momo": {
+      "key": null,
+      "id": "c32c5442-9e61-4899-87e7-6f92b127aaba",
+      "sourceSha256": "fa91685ae4aedd69a4cb5dc795395fb274e0c060cbe39a1ccd5e11a59c32ef55",
+      "state": "complete",
+      "done": ["create", "links"],
+      "sentAt": "2026-12-07T07:57:46Z"
+    },
+    "sprint/001-foundation-of-the-query-core-dialects-schema-base-types": {
+      "key": null,
+      "id": "12024b75-2a9e-4f04-ae5d-c3d53b1d0339",
+      "sourceSha256": "9467f7b361acd8b94be549df62fdaf27d92fd9b520169aaac26b7561b3c01412",
+      "state": "complete",
+      "done": ["create", "scope", "start", "close"],
+      "sentAt": "2026-12-07T07:47:44Z"
+    },
+    "sprint/002-generator-from-go-structs-with-its-type-prerequisites": {
+      "key": null,
+      "id": "22777a62-5900-41af-8154-4611259f489c",
+      "sourceSha256": "e0f041e8eee9c2f1c04784f7f358d01ca9120924e04b7815dd5d14039347e6c8",
+      "state": "complete",
+      "done": ["create", "scope", "start", "close"],
+      "sentAt": "2026-12-07T07:48:19Z"
+    },
+    "sprint/003-sprint-3-postgresql-hardening-migration-safety-bugs-query": {
+      "key": null,
+      "id": "743be37d-e35e-4935-b31a-ddf042f9aa41",
+      "sourceSha256": "8a2428b4f1a6c7d8ee8aeb5666cd33510c32af70bfa6c8fa40b1f7a823bf0f99",
+      "state": "complete",
+      "done": ["create", "scope", "start", "close"],
+      "sentAt": "2026-12-07T07:50:45Z"
+    },
+    "sprint/004-sprint-4-adoption-gaps-from-kuvryn-license-composite-pk": {
+      "key": null,
+      "id": "94c8620e-c095-4124-bb31-def6f39adb85",
+      "sourceSha256": "d856f5bddeccb9f46679ff5619af02c28b175e3df6c93331095625dedde95c79",
+      "state": "complete",
+      "done": ["create", "scope", "start", "close"],
+      "sentAt": "2026-12-07T07:51:17Z"
+    },
+    "sprint/005-sprint-5-security-and-maintainability-hardening": {
+      "key": null,
+      "id": "ad3f4473-85d7-43c2-b21c-c496a2a37c69",
+      "sourceSha256": "5f48aef1cd5a8ba17f882e6985007818a52bbbfd38edf823b6817011d8a76eae",
+      "state": "complete",
+      "done": ["create", "scope", "start", "close"],
+      "sentAt": "2026-12-07T07:51:29Z"
+    },
+    "sprint/006-sprint-6-split-the-root-package-into-subpackages-and-keep": {
+      "key": null,
+      "id": "7930caea-426c-47ed-937e-0e3ead5eab29",
+      "sourceSha256": "2a00fe3933df62f0ddfe3938a4479eaa6d065a153ec1805e02d7c76dd4b723ef",
+      "state": "complete",
+      "done": ["create", "scope", "start", "close"],
+      "sentAt": "2026-12-07T07:51:51Z"
+    },
+    "sprint/007-sprint-7-finish-every-open-backlog-story-auditing-each": {
+      "key": null,
+      "id": "544cc79a-ac17-4423-ad78-8d05c59e1688",
+      "sourceSha256": "045c33d491bfdd27fd6572245249accf78095c18e84d00685832720ba682d8c9",
+      "state": "complete",
+      "done": ["create", "scope", "start", "close"],
+      "sentAt": "2026-12-07T07:52:36Z"
+    },
+    "sprint/008-sprint-8-fix-the-kuvryn-orbit-port-issues-73-to-79-and-the": {
+      "key": null,
+      "id": "58ef98f0-a996-4dc7-9518-e763b5db3453",
+      "sourceSha256": "1d86740aa40147564d90de654bdf7a9ab5f88009abdfe29aaa6c1cb807ef6d55",
+      "state": "complete",
+      "done": ["create", "scope", "start", "close"],
+      "sentAt": "2026-12-07T07:54:16Z"
+    },
+    "sprint/009-fix-every-open-github-issue-86-to-108-the-kuvryn-orbit-port": {
+      "key": null,
+      "id": "1febd695-49cb-4f38-b339-a55fb4f7d664",
+      "sourceSha256": "b827ca1df38a33a9c41a327e659d24fb6972256df8ca7c5659f3dd6a1f70ae30",
+      "state": "complete",
+      "done": ["create", "scope", "start", "close"],
+      "sentAt": "2026-12-07T07:54:31Z"
+    },
+    "story/20261104-001-momo-01-task-1-repository-licence-and-community": {
+      "key": "MOMO-19",
+      "id": "543541fb-64f8-418a-9a2b-2c0dfa1bd5a3",
+      "sourceSha256": "20f1d3a6f35e1eab69e75b7c3e958030b754f8028b583d2ffc3436b737d18ef2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:44:56Z"
+    },
+    "story/20261104-002-momo-01-task-2-makefile-and-local-command-parity": {
+      "key": "MOMO-20",
+      "id": "a0c51fe3-3e63-4ea3-a591-68fcbf0a5fb4",
+      "sourceSha256": "c514a1ce67070c89c29a68a6e0f20a4abce9a0c5765785df7430c2911fb32f6e",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:44:57Z"
+    },
+    "story/20261104-003-momo-01-task-3-dialect-full-capability-set-flavo": {
+      "key": "MOMO-21",
+      "id": "15c08021-5676-4768-9152-3bd639e70500",
+      "sourceSha256": "1e30a0e8aa852bd77793cc931d3c1eaf7673308ab0034008a7615650af63db86",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:44:57Z"
+    },
+    "story/20261104-004-momo-01-task-4-schema-base-types-with-json-round": {
+      "key": "MOMO-22",
+      "id": "e7ec8202-2dfd-43bc-b634-08877f474ced",
+      "sourceSha256": "a2f605852bd48e11375fadc3f32a286f6bb57b886bb967a63db4b8f43e77aa05",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:44:57Z"
+    },
+    "story/20261104-005-momo-01-task-5-snapshot-format-versions-and-refu": {
+      "key": "MOMO-23",
+      "id": "ae12c24f-6efe-4bd8-9085-b8d9a8d5a73f",
+      "sourceSha256": "cfd5e68ffc87dce26ea57f526e5286bca071a21033c4c6d58a514fddcc7d656a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:44:58Z"
+    },
+    "story/20261104-006-momo-01-task-6-normalization-of-types-expression": {
+      "key": "MOMO-24",
+      "id": "0062558a-1ccc-40e4-994c-c8253ae467c1",
+      "sourceSha256": "cf990a47af549a8e7b95dcb0060c078ee47e9a544827d8793969d454d3f34b0b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:44:58Z"
+    },
+    "story/20261104-007-momo-01-task-7-canonical-sort-for-every-base-col": {
+      "key": "MOMO-25",
+      "id": "0638d169-879d-4ec0-96fd-40fefcc20f6d",
+      "sourceSha256": "81754d652a14b47a7335752f585060722e34606512eb018f13a0890c40c6c780",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:44:58Z"
+    },
+    "story/20261104-008-momo-01-task-8-error-sentinels-structured-error": {
+      "key": "MOMO-26",
+      "id": "fbe441de-7245-4e85-847a-355186646f58",
+      "sourceSha256": "7835feac324e26727877e84e4f132d508dcb320b96a16bfa74f3e779a66f5727",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:44:59Z"
+    },
+    "story/20261104-009-momo-01-task-9-fake-driver-and-shared-model-fixt": {
+      "key": "MOMO-27",
+      "id": "0202a6c1-1534-41be-8798-fc5106b8e1e0",
+      "sourceSha256": "f2cc73c0ee9537b9ce88788ad10d29eb412e21b83a02dbce637c9e4e1aaa27c4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:44:59Z"
+    },
+    "story/20261104-010-momo-01-task-10-spike-repairs-flags-qualified-ta": {
+      "key": "MOMO-28",
+      "id": "55137a97-bbd4-4f35-908e-29b2e59941b3",
+      "sourceSha256": "ce58a88a75dbd4d18138081d35d8ea8159302c18afead8c462f40f072e9a8cc4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:00Z"
+    },
+    "story/20261104-011-momo-01-task-11-placeholders-quoting-and-the-bui": {
+      "key": "MOMO-29",
+      "id": "2f2a3adf-0be1-4cc2-95a3-fa125bbad540",
+      "sourceSha256": "2aed8157b6f6f5743f081914f18252565df91a1548b0d87a6cb5c6d61b9db1bb",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:00Z"
+    },
+    "story/20261104-012-momo-01-task-12-raw-sql-placeholders": {
+      "key": "MOMO-30",
+      "id": "a6dbe36c-a036-4d3e-8af1-2ef12bab02a7",
+      "sourceSha256": "96be055642db296240bec26686edd96968aee5571e387f2343a6436838497dcf",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:01Z"
+    },
+    "story/20261104-013-momo-01-task-13-select-rendering-golden-tests": {
+      "key": "MOMO-31",
+      "id": "f6351ed2-17b7-4c0b-9128-ab1b34fbba02",
+      "sourceSha256": "3b1723b3ea5f878e73f00d15675919a18c1b4a13499b983136acd329387d2476",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:01Z"
+    },
+    "story/20261104-014-momo-01-task-14-keyset-pagination-with-determini": {
+      "key": "MOMO-32",
+      "id": "2f303a98-9c17-4d7b-9e5d-483f73c9e0a9",
+      "sourceSha256": "8d0696f023e6d772434308e5810494a9287fe7bb1a37d992fb615e19213cd37d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:01Z"
+    },
+    "story/20261104-015-momo-01-task-15-query-immutability-under-concurr": {
+      "key": "MOMO-33",
+      "id": "627eedca-5ef7-4c5a-882a-38e475f0da83",
+      "sourceSha256": "b1615fd4c22a06959ca63e376cb3ecce37217175e9a1cb2b3a091d42b6109288",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:02Z"
+    },
+    "story/20261104-016-momo-01-task-16-cursor-closing-and-empty-result": {
+      "key": "MOMO-34",
+      "id": "6c629837-9b40-423b-a5cc-59cbc682e518",
+      "sourceSha256": "89b4ea920468f8b41ced5cfdcce197b4460aeb06d10425d654900e9949d1fc23",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:02Z"
+    },
+    "story/20261104-017-momo-01-task-17-compile-fail-harness-and-valid-e": {
+      "key": "MOMO-35",
+      "id": "b30369ad-61d1-41e8-8d83-dbc019480191",
+      "sourceSha256": "ec2dcf76cc9d8cf8338ce02585a7b77ccf5f9ad6d7090164dc3c36bf2feb29a3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:03Z"
+    },
+    "story/20261104-018-momo-01-task-18-test-database-url-helpers-and-po": {
+      "key": "MOMO-36",
+      "id": "47535d81-c121-48fc-b996-a925de96d81f",
+      "sourceSha256": "0ed5fc1e038a6242b532f5a051f9a3b1b5325711fe2b4286058a69df4566cd4f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:03Z"
+    },
+    "story/20261104-019-momo-01-task-19-ci-workflow-core-with-the-postgr": {
+      "key": "MOMO-37",
+      "id": "0b602781-45ec-433e-9799-e135d24d1cf3",
+      "sourceSha256": "4cb85cb055e26bedcafdf83b0de987646363c321801ab84d98a4f74633345a71",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:04Z"
+    },
+    "story/20261104-020-momo-01-task-20-security-and-supply-chain-workfl": {
+      "key": "MOMO-38",
+      "id": "cb8767a8-bdf1-4e89-94ac-f198e17f6e91",
+      "sourceSha256": "f16216d5c8a597fb59a59cbdd406e2c0f5436d010015cbb7637f20afece5d8e5",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:04Z"
+    },
+    "story/20261104-021-momo-01-task-21-release-automation-and-pr-title": {
+      "key": "MOMO-39",
+      "id": "3f9aacaf-6f13-4955-8213-876644e16d86",
+      "sourceSha256": "ca0536df47447f5381c35b54f7cff6f6e904ac672f40aa512c7eae6d29ebd08b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:04Z"
+    },
+    "story/20261104-022-momo-01-task-22-import-graph-guard": {
+      "key": "MOMO-40",
+      "id": "5bece5e0-fd82-4cf6-8cc6-0a8f699b95a0",
+      "sourceSha256": "28042c584866bedc2adcf186bf26915c03154bf2aaf03073a56e89fd3a10e21d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:05Z"
+    },
+    "story/20261104-023-momo-01-task-23-foundation-gate": {
+      "key": "MOMO-41",
+      "id": "27fdb3c0-a456-41e3-bcd4-b35cf46daa91",
+      "sourceSha256": "4d4fe20bffe3c0e7a7ae9b697aa6fb89079b17fa61fd287a575fed112a6b8e08",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:05Z"
+    },
+    "story/20261104-024-momo-09-task-1-queryevent-pool-wait-transaction": {
+      "key": "MOMO-42",
+      "id": "4491d0c4-5cd8-4b65-b8c3-0a5aa3c4c585",
+      "sourceSha256": "db0b1d2dd6784ec4be20393cff924c3faddac802656074a39f8e70e7d8391222",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:06Z"
+    },
+    "story/20261104-025-momo-02-task-1-companion-dsl-in-the-root-runtime": {
+      "key": "MOMO-43",
+      "id": "486e2657-d4c1-4548-9020-a2d18aeae2db",
+      "sourceSha256": "5c88888a0248483f0da71c616c9abb3b6a3f089afc480666a55d6ad07c2b76ed",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:06Z"
+    },
+    "story/20261104-026-momo-02-task-2-struct-tag-grammar-with-the-full": {
+      "key": "MOMO-44",
+      "id": "c33aae14-3be2-4043-8a6d-317088896698",
+      "sourceSha256": "7626e9579f8d584ff1e5fe5a6cb4c1fc96a8fec050f87746ad5ccf1a91ae1ca2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:06Z"
+    },
+    "story/20261104-027-momo-02-task-3-momo-naming-preset": {
+      "key": "MOMO-45",
+      "id": "bf11f094-1e64-4cb2-865f-b13a13ea3e45",
+      "sourceSha256": "cd4124f4f5701290de1d33fb3ef5e8381b271050b05e6d797aeebfacb86498c7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:07Z"
+    },
+    "story/20261104-028-momo-02-task-4-record-gorm-bun-and-ent-naming-fi": {
+      "key": "MOMO-46",
+      "id": "ad13d0b1-2984-4b3e-a93a-09425f34e42d",
+      "sourceSha256": "0ab7883f19fe362bf2b13a0afafc21491e664ed14c5bbf407bc5b7c988bb40f0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:07Z"
+    },
+    "story/20261104-029-momo-02-task-5-gorm-bun-and-ent-naming-presets-m": {
+      "key": "MOMO-47",
+      "id": "fad43dba-d011-49a5-8ab9-a3d1bdaeab21",
+      "sourceSha256": "7feb3a7200dc03ef1ddc5f51ef45ce00cf1effa25ce83c999e8f53441dff6238",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:08Z"
+    },
+    "story/20261104-030-momo-02-task-6-package-loading-with-positioned-d": {
+      "key": "MOMO-48",
+      "id": "717cf89c-8195-444d-815c-06959c55f470",
+      "sourceSha256": "5efc5d6c2f1db73934222ecc42717b5fad6f22b2f03c344e0dd6b35f24fcc21c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:08Z"
+    },
+    "story/20261104-031-momo-02-task-7-model-discovery-from-the-momo-mod": {
+      "key": "MOMO-49",
+      "id": "146258d0-10c1-432d-a695-e5f9c678752c",
+      "sourceSha256": "6a5a8c95c88af45abde424691a374ed7234bda0b21b1706d2a14a8b2b7972125",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:08Z"
+    },
+    "story/20261104-032-momo-02-task-8-embedded-structs-prefixes-and-mix": {
+      "key": "MOMO-50",
+      "id": "f012d3aa-e6bb-480c-a812-08a6bf8a3c45",
+      "sourceSha256": "619319b5334519551fe88b34350cadb0c730a5e379aeb1bf7d1c87d0c48c02c1",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:09Z"
+    },
+    "story/20261104-033-momo-02-task-9-statically-read-momoconfig-compan": {
+      "key": "MOMO-51",
+      "id": "e40f92fa-30a4-469c-948c-b79a116e17f1",
+      "sourceSha256": "a187c5849051848c7f11e1f91bbb5ba89177bb5b3e76f0b67a5c2fce3de0f5ab",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:09Z"
+    },
+    "story/20261104-034-momo-02-task-10-schema-construction-and-tag-effe": {
+      "key": "MOMO-52",
+      "id": "9f151a31-a029-4d41-b65b-d363d97ccc84",
+      "sourceSha256": "8d0a06690c1d7b90cea868f1a5ee24698cf9b69831e203196a46c9cd79bba431",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:09Z"
+    },
+    "story/20261104-035-momo-02-task-11-go-to-sql-type-map-for-the-gener": {
+      "key": "MOMO-53",
+      "id": "f21cb1d1-aacd-4b94-bf94-23dfca7c98d3",
+      "sourceSha256": "53530daab82d4af8319a9a47b691f760f29744694438ec9307adbcbf4c1cf9d4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:10Z"
+    },
+    "story/20261104-036-momo-02-task-12-field-write-permissions-s-71-wit": {
+      "key": "MOMO-54",
+      "id": "fa6b1715-cc6b-4e8f-af1e-36b24147c16f",
+      "sourceSha256": "9210a562078279d1de3f27019150ce6b1c05fbd46e3e0b75cec353f726e1765b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:10Z"
+    },
+    "story/20261104-037-momo-02-task-13-column-and-relation-descriptors": {
+      "key": "MOMO-55",
+      "id": "e60ce00c-2162-4086-b555-361b403d9e5a",
+      "sourceSha256": "3e343a998d4ccb17fac1ff8eb89c7dd08daaa2bd8ee785833d95181b134b08b4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:11Z"
+    },
+    "story/20261104-038-momo-02-task-14-momometa-emission-in-the-model-p": {
+      "key": "MOMO-56",
+      "id": "1181fb54-9a44-4450-ab50-a9414644c7be",
+      "sourceSha256": "b7d733cd16caa4bc87a78c3a1c9844d85799effed1c18f28e74843b317941342",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:11Z"
+    },
+    "story/20261104-039-momo-02-task-15-generated-columnbyname-allowlist": {
+      "key": "MOMO-57",
+      "id": "4ccc3611-28c9-483b-b280-9a4b63053bfd",
+      "sourceSha256": "1981dda0d8b9e1b6588a0e3254a0e26f4298950fc55e0b83874c70985b45149e",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:11Z"
+    },
+    "story/20261104-040-momo-02-task-16-identifier-collisions-and-reserv": {
+      "key": "MOMO-58",
+      "id": "4f349027-9d5f-40a2-bfd0-fdbf3d1bf30d",
+      "sourceSha256": "93e203238c9cafc7d37ee914f1b049ac14f9169cc7bcceca4cef0288ec3147e8",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:12Z"
+    },
+    "story/20261104-041-momo-02-task-17-the-writer-collision-safe-determ": {
+      "key": "MOMO-59",
+      "id": "8a8b82a8-f709-4e41-9e6f-5e917d47fea7",
+      "sourceSha256": "2c7c57e77a54b622c9352414e0cc6d30fa35ab544435783102c529d253ac9b3a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:12Z"
+    },
+    "story/20261104-042-momo-02-task-18-emit-pipeline-and-determinism": {
+      "key": "MOMO-60",
+      "id": "06228f31-0ad0-48fa-a178-01b13b98be4a",
+      "sourceSha256": "79c7ef7a81596d490623320d7bcae30310ed7b7d0c06dde11732074fdb3c7149",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:13Z"
+    },
+    "story/20261104-043-momo-02-task-19-cross-package-generation-without": {
+      "key": "MOMO-61",
+      "id": "359528c1-22d6-4ce0-af67-372a5d363c26",
+      "sourceSha256": "a6b46d7d28f0be507aafdcef70be29afb686bf1e985fee201dcdfcb47ca9ba14",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:13Z"
+    },
+    "story/20261104-044-momo-02-task-20-generator-plugin-interface-s-62": {
+      "key": "MOMO-62",
+      "id": "4b3f3f13-8ca1-4496-abe3-e73a546df219",
+      "sourceSha256": "7990e4238b19f56e762c42cbdd6a33a2c82605b863057594b6723964d0b4b72e",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:13Z"
+    },
+    "story/20261104-045-momo-02-task-21-momo-yaml-configuration-and-nami": {
+      "key": "MOMO-63",
+      "id": "7b25e767-71da-4f37-ba38-799eaa7bc818",
+      "sourceSha256": "8a513550263920a0239afaada897e0c6abd53e4f803053a0ee31e7512ed4824e",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:14Z"
+    },
+    "story/20261104-046-momo-02-task-22-example-models-with-go-generate": {
+      "key": "MOMO-64",
+      "id": "160438cb-1d77-4076-9906-9bfc2fef4e8a",
+      "sourceSha256": "73998199de05d0a122e014e7fbf7af5062ec4698f34ed8076b81d99086a81df3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:14Z"
+    },
+    "story/20261104-047-momo-02-task-23-cli-momo-generate-and-check-and": {
+      "key": "MOMO-65",
+      "id": "1de17352-cf4a-4bba-8541-a5b3a12f3fc6",
+      "sourceSha256": "7508cb18792fbff21406cf6deb9c4352a8b976f9c83908234ffe8928dacddd30",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:15Z"
+    },
+    "story/20261104-048-momo-02-task-24-generated-code-size-and-compile": {
+      "key": "MOMO-66",
+      "id": "3dc902ad-d590-407a-bc8e-7f294cff263a",
+      "sourceSha256": "252ca5b74e80c803495d9d7104e096230b055e3ddd721a40c475b3ad7d463fc6",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:15Z"
+    },
+    "story/20261104-049-momo-02-task-25-plan-gate-for-the-generator": {
+      "key": "MOMO-67",
+      "id": "66512950-bd79-4298-8114-1581d7990355",
+      "sourceSha256": "c0a027dad13a7dba786fde71ba208bbe6c3dad71138af5bdc1080885b80766b8",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:15Z"
+    },
+    "story/20261104-050-momo-02-task-26-view-models-and-momowritable": {
+      "key": "MOMO-68",
+      "id": "45b33163-b934-414c-ab1b-b32f21b60541",
+      "sourceSha256": "877947b0e8074be916140f34a2c9df1546c5dba3661e120c3b4db1eb7460b010",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:16Z"
+    },
+    "story/20261104-051-momo-02-task-27-companion-schema-declarations-st": {
+      "key": "MOMO-69",
+      "id": "b6c738aa-9827-46ff-8bf2-9c7a01c57d07",
+      "sourceSha256": "99ad44736136a18074b376f3cc66f69c5d3920ffa9af09427defea66ba7fb3a9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:16Z"
+    },
+    "story/20261104-052-momo-02-task-28-relation-descriptor-emission-pla": {
+      "key": "MOMO-70",
+      "id": "64ab2bcc-eaf8-4374-aa8c-e52b6a1a8bc2",
+      "sourceSha256": "37dccc14cb0c72b13beae746510316eb34553c0d355624000b0b3db5df4c2ffd",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:18Z"
+    },
+    "story/20261104-053-momo-02-task-29-model-hooks-s-85-in-generated-me": {
+      "key": "MOMO-71",
+      "id": "9a7c4d01-f667-43cb-a154-7cde14e2342e",
+      "sourceSha256": "9bcb9267a5a481173741bc28e6891ea5bca98cf06f3eaf30d414dc18dc0815bb",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:18Z"
+    },
+    "story/20261104-054-momo-02-task-30-field-permissions-at-query-build": {
+      "key": "MOMO-72",
+      "id": "a497afc3-97b4-4dbe-9269-dc87f1b486bd",
+      "sourceSha256": "4767abee7253cb18fe4d8b1eaf1edec2e12f8bfff128e87532005536a8052e60",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:19Z"
+    },
+    "story/20261104-055-momo-02-task-31-generated-header-convention-and": {
+      "key": "MOMO-73",
+      "id": "b8a0864f-5cc6-4f4c-bcf9-698c27882369",
+      "sourceSha256": "b1581dcd8ded32a12521bbb6b33fe6e2b57e028ddf561a3684cb6b349718703f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:19Z"
+    },
+    "story/20261104-056-momo-03-task-1-testopen-package-with-postgres-an": {
+      "key": "MOMO-74",
+      "id": "86d38413-66d8-438a-913e-930c871f9d16",
+      "sourceSha256": "8e600e6eb3c05805c8a888c07599482fae564c5412c5488dc91b074cfe9cfd8e",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:20Z"
+    },
+    "story/20261104-057-momo-03-task-2-optional-driver-capability-interf": {
+      "key": "MOMO-75",
+      "id": "2cf6d2cd-ad57-4ea0-86fb-d8131ab79e9b",
+      "sourceSha256": "524e74a16b2b636f068575123cc1b37212578c22a1f070330c7d20fbbe788c16",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:20Z"
+    },
+    "story/20261104-058-momo-03-task-3-error-classification-for-postgres": {
+      "key": "MOMO-76",
+      "id": "5e4d1163-a3d1-48d3-9358-c2d237daea72",
+      "sourceSha256": "715e7c514d1dd6414680bf2a6b2bf19c3049d6559a15978632d3627631f4babb",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:20Z"
+    },
+    "story/20261104-059-momo-03-task-4-pgx-adapter-core-pgxpool-with-per": {
+      "key": "MOMO-77",
+      "id": "a408a246-d997-4d2c-9690-088d2eebc56e",
+      "sourceSha256": "7eb855b6d67923e879cad60d2b0d7df7f6f86f50cb1b7664ca8eabf6295593fe",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:21Z"
+    },
+    "story/20261104-060-momo-03-task-5-pool-acquire-tracer-feeding-momo": {
+      "key": "MOMO-78",
+      "id": "630a42ec-fa06-44ac-989a-1a46f72747f4",
+      "sourceSha256": "ac9112c97a7b0f6ed832278a2f65d7cc3422a357a09722c518a43f6e69610002",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:21Z"
+    },
+    "story/20261104-061-momo-03-task-6-transactions-with-isolation-read": {
+      "key": "MOMO-79",
+      "id": "5138f597-121a-4a2a-88ed-98009528fb8a",
+      "sourceSha256": "c72e2d47fc757ecacdd0ac5db99902e5340e7da69347c30a3a810d7e575cb8af",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:22Z"
+    },
+    "story/20261104-062-momo-03-task-7-pinned-connections-and-pool-stati": {
+      "key": "MOMO-80",
+      "id": "6fc3f190-46f7-4fab-ae69-ab9a29147380",
+      "sourceSha256": "dc6975d4f4143dfa8590dc7396cda4267cf6d19305cad2c53e6e6506c0ac0791",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:22Z"
+    },
+    "story/20261104-063-momo-03-task-8-copy-and-batch-paths-on-postgresq": {
+      "key": "MOMO-81",
+      "id": "11b3f5ee-176f-4dd5-bd89-538093d23702",
+      "sourceSha256": "6b79b45f954b541ca444043d749e0bdc63bd0a221f98701b744d554b4ca4258a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:22Z"
+    },
+    "story/20261104-064-momo-03-task-9-database-sql-adoption-fromsqldb-a": {
+      "key": "MOMO-82",
+      "id": "aeffa415-1550-40f6-82fb-a3a01c2ac749",
+      "sourceSha256": "7b9588839fc8e58574db26993fc151b7f4e284df027ee4e1c7300116bed8873f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:23Z"
+    },
+    "story/20261104-065-momo-03-task-10-pgbouncer-transaction-mode-compa": {
+      "key": "MOMO-83",
+      "id": "287cdb1a-2005-4456-8201-1f2246c631cf",
+      "sourceSha256": "bb4c90061820aaf80fa245a3d2247e73e0bffd664f7c58ae67599f6dcd5b3ce4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:23Z"
+    },
+    "story/20261104-066-momo-03-task-11-read-replica-routing-with-a-unit": {
+      "key": "MOMO-84",
+      "id": "950c0691-9c7e-43e0-be07-dc3d28388674",
+      "sourceSha256": "a7b6898195c86d9cc882cdb41a8675b80cd368541a8e4ca1f9d62c31e04fa5a7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:24Z"
+    },
+    "story/20261104-067-momo-03-task-12-iterator-closes-the-cursor-on-ea": {
+      "key": "MOMO-85",
+      "id": "bab14755-7c69-431c-a3c0-3c329a116671",
+      "sourceSha256": "01855eebb42eb3103f4d312e07a0925f6563efe386f69a479e0a2e7b97a01c0b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:24Z"
+    },
+    "story/20261104-068-momo-03-task-13-pool-statistics-track-acquisitio": {
+      "key": "MOMO-86",
+      "id": "0b6dd412-2d54-4938-8a5e-eeeb9b0b98b1",
+      "sourceSha256": "ed9688d000534dbb0dbc159992c467fd80aaa033a19c2b1da035dc13373259ba",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:24Z"
+    },
+    "story/20261104-069-momo-03-task-14-serverversion-for-merge-gating": {
+      "key": "MOMO-87",
+      "id": "6852240d-f10c-4f4e-af98-d486235b58d4",
+      "sourceSha256": "9317f4e5af6885776409f94539575fef85ae2ad3fd92670ad519870bfa570de9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:25Z"
+    },
+    "story/20261104-070-momo-04-task-1-schema-types-for-snapshots-and-ma": {
+      "key": "MOMO-88",
+      "id": "91ce76ce-d706-4702-8467-67b9ab49596b",
+      "sourceSha256": "a618f66ce65ca0d0255621be0772e5c074bfc7c6eac9086adca579c9945090ce",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:25Z"
+    },
+    "story/20261104-071-momo-04-task-2-schema-normalization-and-fuzznorm": {
+      "key": "MOMO-89",
+      "id": "95fd8a16-bca5-48e2-9248-c8e4db88d815",
+      "sourceSha256": "b148033ed7a31bd44d838e277f4fab65359b39148fe7945ff6625a56ad6ed5ad",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:25Z"
+    },
+    "story/20261104-072-momo-04-task-3-migrate-core-types-errors-options": {
+      "key": "MOMO-90",
+      "id": "f04bbb28-05d6-44ec-82b3-edfeb6bff577",
+      "sourceSha256": "60868c6ab1b8a5caef10acade3eda09e9d59b181fabe41c58934bb6a24dc5437",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:26Z"
+    },
+    "story/20261104-073-momo-04-task-4-migration-file-discovery-directiv": {
+      "key": "MOMO-91",
+      "id": "e95f5e46-55af-4ac1-8a22-efa02e9d7b53",
+      "sourceSha256": "55ea6562c50c464d61f9d340da9466239d878b1f99cad841f260143c956ff063",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:26Z"
+    },
+    "story/20261104-074-momo-04-task-5-momo-sum-checksum-file": {
+      "key": "MOMO-92",
+      "id": "eb3d3c90-2ab9-483e-982b-70ddf92af3c5",
+      "sourceSha256": "9c2b29154c521f52a93b1449bf4e7db5e08847da20956d4ac35b02588f96d36a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:26Z"
+    },
+    "story/20261104-075-momo-04-task-6-snapshot-wrapper-with-parent-vers": {
+      "key": "MOMO-93",
+      "id": "f6c689f4-b864-4b37-a971-720606523d93",
+      "sourceSha256": "3f2a5410206ca1b7fe182b5ebdfa7cdc2e6600668d521982e8202ed9a9465fce",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:27Z"
+    },
+    "story/20261104-076-momo-04-task-7-offline-chain-numbering-and-valid": {
+      "key": "MOMO-94",
+      "id": "6ffe2870-078f-4476-9bc9-4244c4d95a83",
+      "sourceSha256": "cca9917d522399b7154cf21f5eedfe3631b429dc628b6fe3fdbaf8dc64b394d9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:27Z"
+    },
+    "story/20261104-077-momo-04-task-8-pure-diff-engine-with-explicit-re": {
+      "key": "MOMO-95",
+      "id": "d0d31231-bd06-4e43-8e91-a0c8cb590826",
+      "sourceSha256": "91704151882f3c1d2891f3621d4349f11dd6f85ea141386cc8a9aefe9da1dddd",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:27Z"
+    },
+    "story/20261104-078-momo-04-task-9-dependency-aware-ordering-of-mana": {
+      "key": "MOMO-96",
+      "id": "d2a2d4dc-5529-46df-94dc-5125b56f856b",
+      "sourceSha256": "4df527f4f2cd769e1598aa1a150d011c7574deca7fea60abdfa75cdd8ad0414d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:28Z"
+    },
+    "story/20261104-079-momo-04-task-10-postgresql-inspection-schemas-ex": {
+      "key": "MOMO-97",
+      "id": "14b88bce-1155-49dc-a41f-945f99c777e6",
+      "sourceSha256": "446fb450acaf952eaa3e2c4566cfc4a84a2bd79eab4217a6c3218408a1f5856d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:28Z"
+    },
+    "story/20261104-080-momo-04-task-11-postgresql-inspection-indexes-ex": {
+      "key": "MOMO-98",
+      "id": "399f5d03-fb43-42cc-8654-4b1ece1b3cc1",
+      "sourceSha256": "c3ed5b9cf709465e9bfa37b1277137fcfe73c728bea5fa8e06255e02b73508b5",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:28Z"
+    },
+    "story/20261104-081-momo-04-task-12-postgresql-inspection-views-func": {
+      "key": "MOMO-99",
+      "id": "c7be63e2-94cd-4c55-a55a-96ecdea50d1b",
+      "sourceSha256": "b5f9d6b5812d22d18eaf389b6d532d3101185334b2c30a7eda254689dba8c9e7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:29Z"
+    },
+    "story/20261104-082-momo-04-task-13-postgresql-render-for-all-change": {
+      "key": "MOMO-100",
+      "id": "885a2be5-01bb-4659-a5ce-e1ccc9016cd6",
+      "sourceSha256": "b64b480bbf071964fe25294ad9fe9ac2da32c3e0720217aedde533641d4dd787",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:29Z"
+    },
+    "story/20261104-083-momo-04-task-14-postgresql-migration-lock-and-se": {
+      "key": "MOMO-101",
+      "id": "a0e7af05-c47b-4a65-8949-540f00d51628",
+      "sourceSha256": "87232c102acc74ddc89053c64672d2ca51c3166fed82b8b08d46da6b49111392",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:29Z"
+    },
+    "story/20261104-084-momo-04-task-15-runner-history-table-failure-rec": {
+      "key": "MOMO-102",
+      "id": "9fcc6646-16b2-4e16-8660-3503d83ab9aa",
+      "sourceSha256": "e24c33780a0f09c3dfe017e89237f2ae31785073b6f156792905e52b4c302003",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:30Z"
+    },
+    "story/20261104-085-momo-04-task-16-engine-apply-plan-status-with-lo": {
+      "key": "MOMO-103",
+      "id": "718de302-1dd1-48c7-b15f-a56b26f39627",
+      "sourceSha256": "c7eb37f43db55cc350293a65ee22680d7aa35222eaf1d9a810c907e6c48b7dee",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:30Z"
+    },
+    "story/20261104-086-momo-04-task-17-diff-writes-files-no-change-roun": {
+      "key": "MOMO-104",
+      "id": "041eadab-2885-4878-889b-820c0471cb03",
+      "sourceSha256": "bea29aaf4095a613441c38f95a590e4ed5eca75ad6e44edd6c52c050bce4f475",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:30Z"
+    },
+    "story/20261104-087-momo-04-task-18-baseline-and-drift": {
+      "key": "MOMO-105",
+      "id": "3853a889-fd2c-4453-863a-d5989ddd2c5e",
+      "sourceSha256": "317c6ca89289ae4bebbb4caad19ec46059b8f5a610e9abda9ef477b49532e9ec",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:31Z"
+    },
+    "story/20261104-088-momo-04-task-19-optional-authored-down-migration": {
+      "key": "MOMO-106",
+      "id": "900c5d01-c669-4e59-83d4-ca7ce4ff5255",
+      "sourceSha256": "36c80242aae7500c64004d00990144c318e6cf3966ffa94786539fa50220f430",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:31Z"
+    },
+    "story/20261104-089-momo-04-task-20-automigrate-additive": {
+      "key": "MOMO-107",
+      "id": "e1345127-03fa-4e8b-95b2-5c6b9bcdb9a9",
+      "sourceSha256": "d7abd99449d28bfa175c14dfd43207e8c26d761d96a1c4d83e6c2f7fe1606e3c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:31Z"
+    },
+    "story/20261104-090-momo-04-task-21-staged-changes-end-to-end-postgr": {
+      "key": "MOMO-108",
+      "id": "a7f8f713-9adb-4e11-8dae-e79a19d9c10d",
+      "sourceSha256": "b2bc87c334f7c9c3355314aa95b2a94567b1eb09f52c1adaae119424c8764680",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:32Z"
+    },
+    "story/20261104-091-momo-04-task-22-postgresql-schemas-and-drift-acr": {
+      "key": "MOMO-109",
+      "id": "1926488a-21d8-4a92-aac7-3a77ac1b9883",
+      "sourceSha256": "356de6e7b0417a5ccda0d71b25f22127f9f7822e90bc53417dc90e7d96c6f816",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:32Z"
+    },
+    "story/20261104-092-momo-04-task-23-per-transaction-row-level-securi": {
+      "key": "MOMO-110",
+      "id": "d9a57119-6c7d-4ac7-9f57-bd3ba7e012c0",
+      "sourceSha256": "8f72d7a58201a7eb938e9718ea1fc4e0d76e30d529234a27aa7a57c1137797a7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:32Z"
+    },
+    "story/20261104-093-momo-04-task-24-least-privilege-roles-ddl-refuse": {
+      "key": "MOMO-111",
+      "id": "013f70da-9064-4dc0-be16-43d9c95d0154",
+      "sourceSha256": "b43bc738a1a43adfd0d9031f7355ed84ab833235ce6f9aec948eb8d22e79ea56",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:33Z"
+    },
+    "story/20261104-094-momo-04-task-25-postgresql-end-to-end-apply-with": {
+      "key": "MOMO-112",
+      "id": "dfbf0cf1-8dbd-43e3-a783-253c7f04771f",
+      "sourceSha256": "4fa81c847fa71fb529aff59b44bf39e02de235cca36f4724c8eb918633c7d779",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:33Z"
+    },
+    "story/20261104-095-momo-04-task-26-migration-lint-with-severities-a": {
+      "key": "MOMO-113",
+      "id": "62f7d65b-da4b-4528-97b7-ba9e9a80738e",
+      "sourceSha256": "f8d55271e9c27f6b9bab8ea508bf2aef0d705b476bfe046faa73c1629a5ab53f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:33Z"
+    },
+    "story/20261104-096-momo-04-task-27-rebase-onto-a-target-directory-o": {
+      "key": "MOMO-114",
+      "id": "d01c47c0-a998-462c-be39-060d00bf0e5a",
+      "sourceSha256": "aaf036ca007268123819089c11363fc16a13ec86e6ae83f490cde429736d8076",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:34Z"
+    },
+    "story/20261104-097-momo-04-task-28-cli-url-redaction-and-tls-warnin": {
+      "key": "MOMO-115",
+      "id": "03a1df21-e4cf-4cee-af46-9fd9288f4d5a",
+      "sourceSha256": "1f64080a62ed457c2285b5789bd09b11fd151013161e7c9209c0db5491d4d207",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:34Z"
+    },
+    "story/20261104-098-momo-04-task-29-cli-wiring-for-every-migrate-com": {
+      "key": "MOMO-116",
+      "id": "71ddb770-2d0d-45f8-b1fd-94249072f392",
+      "sourceSha256": "c7a0f75355a764c522d6a72589087639fa5f497ba86d0ea324775b55f7e809aa",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:35Z"
+    },
+    "story/20261104-099-momo-04-task-30-format-version-tests-across-pers": {
+      "key": "MOMO-117",
+      "id": "715cf69d-97af-406d-99cf-7c3b9a48b085",
+      "sourceSha256": "44a0d32c15b1bcb1736cbf32a86c17846d7f4a305d901d8fa0a4f887de30c907",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:35Z"
+    },
+    "story/20261104-100-momo-04-task-31-docs-for-migration-safety-and-re": {
+      "key": "MOMO-118",
+      "id": "3d8258c9-8a58-42cd-860c-cd33cf6eb2f3",
+      "sourceSha256": "0223d004ebc903fded6191d377f729975c5729a37d25f9caa5c3b72a36ad12f0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:35Z"
+    },
+    "story/20261104-101-momo-04-task-32-views-and-materialized-views-as": {
+      "key": "MOMO-119",
+      "id": "151de476-6363-4538-a5e8-477835268fbe",
+      "sourceSha256": "62549716f33c338f0810c588a3732fc03908ebf2a7edb22f1432982401a3ccee",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:36Z"
+    },
+    "story/20261104-102-momo-05-task-1-integration-fixtures-capabilities": {
+      "key": "MOMO-120",
+      "id": "1e1509a1-a243-4efe-a513-dcf5fa87df31",
+      "sourceSha256": "25243dca79d59c4dbf156be2494322d1e7c977e2304379c4459217d5fcf3c83f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:36Z"
+    },
+    "story/20261104-103-momo-05-task-2-transactions-error-classification": {
+      "key": "MOMO-121",
+      "id": "8b16f349-35ca-4534-a7a5-eb85a486de09",
+      "sourceSha256": "ab8d8c11812822f593d9fa5913db98b85b6bcecf339f041c2970831953024a36",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:37Z"
+    },
+    "story/20261104-104-momo-05-task-3-safe-names-and-like-escaping-s-43": {
+      "key": "MOMO-122",
+      "id": "d2c70299-8072-4722-a08a-6fdbb820ee38",
+      "sourceSha256": "256d91309ef0ad73f0e5a1139e1bb948d0296c915fba483adfe0252a865d0304",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:37Z"
+    },
+    "story/20261104-105-momo-05-task-4-joins-aliases-and-self-joins": {
+      "key": "MOMO-123",
+      "id": "50b0e5d9-c1f3-47eb-98a4-682379445fd1",
+      "sourceSha256": "3dfbff78762c130793e2bb1cf522b4f5eac6194baf9dacf246ed1c0cc11cd9c0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:37Z"
+    },
+    "story/20261104-106-momo-05-task-5-projections-aggregates-group-by-a": {
+      "key": "MOMO-124",
+      "id": "49cd72c5-c2be-416e-88f1-d96c8f1948d7",
+      "sourceSha256": "7a8bd9626ad2a98b44f6e6061f5f8e54968fac7a35890b2d95df186f8325ba05",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:38Z"
+    },
+    "story/20261104-107-momo-05-task-6-subqueries-ctes-including-recursi": {
+      "key": "MOMO-125",
+      "id": "264fe03b-9657-4ef1-8d64-614621679322",
+      "sourceSha256": "8c235f176b37acf32bffd5960f9d58c4031a037690fb5fb2fd240cd8fffa1b85",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:38Z"
+    },
+    "story/20261104-108-momo-05-task-7-keyset-pagination-integration-tes": {
+      "key": "MOMO-126",
+      "id": "8767c228-b92b-446e-9acf-6bd2a3f475bc",
+      "sourceSha256": "b4505784b7d9f68217285e893261932994dc53a1a8e2dea6736344d4753b649c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:38Z"
+    },
+    "story/20261104-109-momo-05-task-8-locking-optimizer-hints-and-runti": {
+      "key": "MOMO-127",
+      "id": "7ed8b1ad-af03-420f-ba9a-7eb9211d0a81",
+      "sourceSha256": "a2f78fe4d9fb4bb8c53fdb08c15670ebcf2484bb81e01e08cf420a9580139797",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:39Z"
+    },
+    "story/20261104-110-momo-05-task-9-returning-on-insert-update-and-de": {
+      "key": "MOMO-128",
+      "id": "965a2092-2be9-4f28-95be-8417aa3a1f5e",
+      "sourceSha256": "a0f8e5389cde95fc028bcce78013709dd0cdd8628bcc47783d1ddbda3136ac2f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:39Z"
+    },
+    "story/20261104-111-momo-05-task-10-raw-sql-arguments-named-expanded": {
+      "key": "MOMO-129",
+      "id": "65def9dc-8890-464f-9267-fe31ccca33b6",
+      "sourceSha256": "f3393d006adbccccdf245db01596addd420ce59f6640637dc2efef0da5ee417b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:39Z"
+    },
+    "story/20261104-112-momo-05-task-11-fuzzed-raw-arguments-and-typed-i": {
+      "key": "MOMO-130",
+      "id": "e7cd3e84-eb07-4cdd-b825-e397c284c82c",
+      "sourceSha256": "594f7abbfb431e072b98c3f32bf0ed88ea5dabb110c669bac247d7f7ff129ad4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:40Z"
+    },
+    "story/20261104-113-momo-05-task-12-insert-builder-single-model-bulk": {
+      "key": "MOMO-131",
+      "id": "32f6cd9d-4495-433a-a1c6-c7ef7a57c2b8",
+      "sourceSha256": "78520be88449b403a00f627b6555acc8498cb6bb8e6b016016d314feb87280c9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:40Z"
+    },
+    "story/20261104-114-momo-05-task-13-bulk-insert-chunking-under-the-b": {
+      "key": "MOMO-132",
+      "id": "f756498d-0653-44e6-a7d6-2ddfc0a32182",
+      "sourceSha256": "ae98b3576ead984b32bc5db2e826ba5243ce65efb7b34e6f5f86853116d34953",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:41Z"
+    },
+    "story/20261104-115-momo-05-task-14-copy-bulk-path-through-the-drive": {
+      "key": "MOMO-133",
+      "id": "bbd8a267-0f71-4ff6-a965-2b4454f726d3",
+      "sourceSha256": "7d6db245e17f37756420256af6744de844cea446fb395a1ddf5fc961e59aa946",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:41Z"
+    },
+    "story/20261104-116-momo-05-task-15-update-builder-mutation-guardrai": {
+      "key": "MOMO-134",
+      "id": "396fff3b-c687-4c3a-b85c-40799a36db8b",
+      "sourceSha256": "c90bd475c906d6c0896176c45f63b3ddb1d2252234745b0df1ef095397d5d740",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:41Z"
+    },
+    "story/20261104-117-momo-05-task-16-explicit-write-states-omitted-ze": {
+      "key": "MOMO-135",
+      "id": "b914b70a-a1ff-44ea-80b6-68f64fd9084f",
+      "sourceSha256": "e4cb341b8b52b3c74a03d3b45fba5eb7afe90f4a2cb261cd14f584aad2ed0659",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:42Z"
+    },
+    "story/20261104-118-momo-05-task-17-delete-builder-and-guardrail-s-5": {
+      "key": "MOMO-136",
+      "id": "57affd99-9158-4326-86e0-db3107e48208",
+      "sourceSha256": "d185c1912207f954de1e371a0222c6fb7cfb6f9db27c49e5f2625e084cec675f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:42Z"
+    },
+    "story/20261104-119-momo-05-task-18-soft-delete-variants-s-75-and-th": {
+      "key": "MOMO-137",
+      "id": "c9e76813-5a7c-4e15-b511-cfa78d75b614",
+      "sourceSha256": "891e544528e6afa7ab7d8583ff387c96de5974e176056a5f1c8411903c24e4b0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:43Z"
+    },
+    "story/20261104-120-momo-05-task-19-upsert-by-conflict-target-s-5": {
+      "key": "MOMO-138",
+      "id": "e284ae62-174c-4689-8480-589ee627de19",
+      "sourceSha256": "e0c9768bcb704ec0299d2320706e03632be6c3c5fdab1e73234d687e50dc06eb",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:43Z"
+    },
+    "story/20261104-121-momo-05-task-20-automatic-timestamps-and-the-inj": {
+      "key": "MOMO-139",
+      "id": "626503dc-7800-4cfa-be85-5ef5ab9781a4",
+      "sourceSha256": "05eda53d51b0bc0e72ee858c174f7a82dc2419ef0b1cf854410e6093842d0def",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:43Z"
+    },
+    "story/20261104-122-momo-05-task-21-go-side-defaults-and-validators": {
+      "key": "MOMO-140",
+      "id": "48a4d8c5-b5d5-4e1f-b5a1-f95d58549500",
+      "sourceSha256": "fc31b0a77ba11fbf055b5e917c658d2bc0ce8640d6a9b8da864041a274f4bbf4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:44Z"
+    },
+    "story/20261104-123-momo-05-task-22-codecs-and-the-types-package-s-7": {
+      "key": "MOMO-141",
+      "id": "6878e22a-8549-4482-af65-4bf54fcc3dc0",
+      "sourceSha256": "0fe243f2da6fe72b21f66e245eb8adc304baa2c0fe6bc858f66dd2e16d636724",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:44Z"
+    },
+    "story/20261104-124-momo-05-task-23-documented-type-mapping-with-rou": {
+      "key": "MOMO-142",
+      "id": "4d28b910-dc10-40f6-8025-70db1c6c3257",
+      "sourceSha256": "d0d6f92cbc89072a7914da7ff463abbde62e2c4b5a0ce42562a345d8c5379430",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:45Z"
+    },
+    "story/20261104-125-momo-05-task-24-json-and-array-operators-s-32": {
+      "key": "MOMO-143",
+      "id": "3934b37c-f80f-441c-9948-76d247bebc1b",
+      "sourceSha256": "2abaf67531a7401351c4a468211bf303d56ea811847c855f74231b5b1d0026d4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:45Z"
+    },
+    "story/20261104-126-momo-05-task-25-window-functions-partitioned-and": {
+      "key": "MOMO-144",
+      "id": "782b43f3-848d-48a6-97bb-dbc641c5412d",
+      "sourceSha256": "16ea00f06b2f94f6ab79800503edc47a2a82b215adb803ac8c7d424e79fc9902",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:45Z"
+    },
+    "story/20261104-127-momo-05-task-26-error-redaction-with-detail-acce": {
+      "key": "MOMO-145",
+      "id": "a7513910-8b19-44e2-960c-9ae3aab1cb3b",
+      "sourceSha256": "018bd1140d1ca464be7f90fb1be59b57e2fd96847146507444646d9ea24b74f3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:46Z"
+    },
+    "story/20261104-128-momo-05-task-27-typed-model-hooks-s-85": {
+      "key": "MOMO-146",
+      "id": "c1bab682-3870-471f-aa4d-e825f2a7987e",
+      "sourceSha256": "430ee74704e8f18ee942ea1a89d77fc9fa003e5855b0162262672bdf652f0959",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:46Z"
+    },
+    "story/20261104-129-momo-05-task-28-sensitive-columns-redacted-in-ev": {
+      "key": "MOMO-147",
+      "id": "a356d336-5592-43e0-8698-8d02d4789107",
+      "sourceSha256": "3954df8d143d7cd184c30263d050cfd766af0b00729e487f6ada8f81e09d5b8c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:46Z"
+    },
+    "story/20261104-130-momo-05-task-29-interceptors-and-the-per-handle": {
+      "key": "MOMO-148",
+      "id": "7e335683-b140-4673-b3cf-91523f180865",
+      "sourceSha256": "c3e85c8106815576631e01fab0731b3fc93127c6702464e56e49c9952cbfdc6c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:47Z"
+    },
+    "story/20261104-131-momo-05-task-30-resource-exhaustion-guards-max-r": {
+      "key": "MOMO-149",
+      "id": "6f9d58b6-d642-42b6-a06a-04e995433f77",
+      "sourceSha256": "c9d855fd3719619c80a5313ddaa0220d66359090f63f8ccdfa695061e0a061cd",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:54Z"
+    },
+    "story/20261104-132-momo-05-task-31-result-helpers-pluck-ids-firstid": {
+      "key": "MOMO-150",
+      "id": "3f0309e1-1862-4cb5-9dc3-d73c6ffbc84b",
+      "sourceSha256": "4a67265fdcfe856252e8a4dd33597f22a31f1cb11ec368ba751e28536089d6a3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:54Z"
+    },
+    "story/20261104-133-momo-05-task-32-named-scopes-typed-fragments-and": {
+      "key": "MOMO-151",
+      "id": "d151ab50-1f7d-4081-b680-a0267fa6f816",
+      "sourceSha256": "a23c077e26c47928d64934a894a78564a32db72e46c1498de892171c5684dd5f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:54Z"
+    },
+    "story/20261104-134-momo-05-task-33-merge-with-a-server-version-gate": {
+      "key": "MOMO-152",
+      "id": "031360cb-282f-48cc-8f09-56479eb36a97",
+      "sourceSha256": "8496c66d7b78d742906e6ab406447ac7472decf2f01e4c791d0551f45cba3f1f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:55Z"
+    },
+    "story/20261104-135-momo-05-task-34-momovet-analyzer-for-non-constan": {
+      "key": "MOMO-153",
+      "id": "e150adf9-3e48-4b0c-8c8f-79ff16a1adcc",
+      "sourceSha256": "c705c4c7ca6870c1df29f35cc02d9eafa81636e705874901e3612eedd26a49c9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:55Z"
+    },
+    "story/20261104-136-momo-05-task-35-shared-suite-groups-runall-and-t": {
+      "key": "MOMO-154",
+      "id": "a363b399-5fd6-49b2-82f9-5fed3d3b029d",
+      "sourceSha256": "3195f5d4b76c0ceaf2429f7b6dd4b9faa13f222b39ae3fd815aa5a53d11b7364",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:55Z"
+    },
+    "story/20261104-137-momo-03-task-9b-testpostgressqldbadapter-runs-th": {
+      "key": "MOMO-155",
+      "id": "2b3d3ac6-e781-4a59-8443-57c65286cb51",
+      "sourceSha256": "e4ae69646e8fa6d65a94d5d78d4ba2121661e925bed816cdfb1b4023078c21b8",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:56Z"
+    },
+    "story/20261104-138-momo-06-task-1-normalized-key-encoding": {
+      "key": "MOMO-156",
+      "id": "77491a25-df7c-48ed-af9b-1bf377868ba1",
+      "sourceSha256": "8f06d16ea16f9da3ee1e155a1e58af99d4faf3b1834a1b18e38e6e239635830d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:56Z"
+    },
+    "story/20261104-139-momo-06-task-2-relation-descriptor-type-and-vali": {
+      "key": "MOMO-157",
+      "id": "0f228e1d-46dc-453a-a4ce-a7c1f49f8c49",
+      "sourceSha256": "23187c94a8d1d172fcd7fdcb2894248800def9db8607eff630eb72cb9d599f65",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:57Z"
+    },
+    "story/20261104-140-momo-06-task-3-relation-fixture-models-schema-an": {
+      "key": "MOMO-158",
+      "id": "8d5be32c-8a44-4cb8-835b-3190da23ac27",
+      "sourceSha256": "bab351ad95e543a13f20ece994257d0d5edabe69f8f940ec5c7c3acf642cd3dc",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:57Z"
+    },
+    "story/20261104-141-momo-06-task-4-tuple-in-predicate-and-bind-limit": {
+      "key": "MOMO-159",
+      "id": "5bf91fd2-f4d4-4bff-95d7-c9188db65e70",
+      "sourceSha256": "ad73d871eb2a51726b93e913201a1b80afdf36ab7c292988cadb598afdce3f53",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:57Z"
+    },
+    "story/20261104-142-momo-06-task-5-eager-loading-core-for-belongs-to": {
+      "key": "MOMO-160",
+      "id": "17f00583-b065-40ae-8f93-84176edbc925",
+      "sourceSha256": "ef53fe4b13a70b988662048052943a711ebb7184107c71aafde20dcf26b122c3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:58Z"
+    },
+    "story/20261104-143-momo-06-task-6-has-many-loading-stable-order-par": {
+      "key": "MOMO-161",
+      "id": "c5d57d5f-30e5-42c1-ad7e-dd0785b6c5fa",
+      "sourceSha256": "8b54329794c668aeb12dba52160719869557cad2a65bbfb2ede2d120146a3b60",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:58Z"
+    },
+    "story/20261104-144-momo-06-task-7-composite-keys": {
+      "key": "MOMO-162",
+      "id": "4238fef9-ce58-4cab-aaf6-24e4d34b7dfb",
+      "sourceSha256": "621b3b3088c33a3e3f781ffcb330cba491616ca83c68b88d03670569c3e6feb5",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:59Z"
+    },
+    "story/20261104-145-momo-06-task-8-bind-limit-chunking": {
+      "key": "MOMO-163",
+      "id": "086ddebb-50d6-4e22-ae57-5b2e2e364707",
+      "sourceSha256": "acce1877dcad8bf91a67b2accc4c6a359bd8a4415bef5d99c19c249f75ffa3aa",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:59Z"
+    },
+    "story/20261104-146-momo-06-task-9-many-to-many-through-a-join-table": {
+      "key": "MOMO-164",
+      "id": "29324f7c-bd9d-4830-bf81-6c092987d32b",
+      "sourceSha256": "2d93098c13e962eabdeeebd1f2a500bd07ca83c2aa192217df4b6b7d652f8058",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:45:59Z"
+    },
+    "story/20261104-147-momo-06-task-10-polymorphic-self-referencing-bac": {
+      "key": "MOMO-165",
+      "id": "6b166948-237f-4964-a778-20554fe07299",
+      "sourceSha256": "24a44b45bc3393a336c0d83113edfba1c0d97a46adc79e88272811d2f7f56b8c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:00Z"
+    },
+    "story/20261104-148-momo-06-task-11-nested-filtered-ordered-eager-lo": {
+      "key": "MOMO-166",
+      "id": "3411c41b-375d-4953-a9c0-c6a00372e422",
+      "sourceSha256": "72e33de8a993d62319f3e6723921cbd63dd24e22007c7b1ecbb7b406d40ec3ed",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:00Z"
+    },
+    "story/20261104-149-momo-06-task-12-top-n-per-parent-with-a-window-f": {
+      "key": "MOMO-167",
+      "id": "b9f4f2ab-8b64-44f3-8d87-cb9d45a274bc",
+      "sourceSha256": "02827471641a9b50c8e37ec4236a6ebc21c19770211d64d49ad357a7c5891192",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:00Z"
+    },
+    "story/20261104-150-momo-06-task-13-preload-on-selectquery": {
+      "key": "MOMO-168",
+      "id": "110ed30b-a607-4488-85f1-a0ba2185efe0",
+      "sourceSha256": "9a4498d4c0f6e2db9b55fee9c0a3f4245332f45a0488ce9c7dc426fc0d2eb770",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:01Z"
+    },
+    "story/20261104-151-momo-06-task-14-pipelined-relation-loading-over": {
+      "key": "MOMO-169",
+      "id": "4361ec43-950b-4458-8ca7-18beb507f5b7",
+      "sourceSha256": "d4f704e40e12cad47289d30a7fca8c2a2b260a8aa5a5bc26ee7dfb2012637b77",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:01Z"
+    },
+    "story/20261104-152-momo-06-task-15-single-query-join-loading-for-to": {
+      "key": "MOMO-170",
+      "id": "4da6a9b1-9741-4ffc-91b9-54c98d398881",
+      "sourceSha256": "0a6c782d629821083f1e98e5618c6586ddeba28a99525709687f466b4358a07d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:01Z"
+    },
+    "story/20261104-153-momo-06-task-16-relation-predicates-traversal-an": {
+      "key": "MOMO-171",
+      "id": "172d2528-5144-42d3-a74b-75cb66b0e852",
+      "sourceSha256": "b8fbc316978b560de791a2dba93aa8e9b749accea038573fdc0e884c5ed53760",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:02Z"
+    },
+    "story/20261104-154-momo-06-task-17-association-helpers-link-unlink": {
+      "key": "MOMO-172",
+      "id": "9b14066d-339d-4dc2-9619-f1f1967383b9",
+      "sourceSha256": "301df3a14f16d54d6eb38fafc3240507215bd6d2011fee730ae7f3b688a0fa80",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:02Z"
+    },
+    "story/20261104-155-momo-06-task-18-graph-writes-creategraph-findorc": {
+      "key": "MOMO-173",
+      "id": "7e78aceb-d1c3-4749-992f-1b81ef34858e",
+      "sourceSha256": "11cbfac278681cecd3be94537b5fcfacaa13eb9421d43a6576387aa85378a04a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:02Z"
+    },
+    "story/20261104-156-momo-07-task-1-vector-value-types-and-validation": {
+      "key": "MOMO-174",
+      "id": "473e0c9e-3fe9-4c03-b9d4-6efe035a4675",
+      "sourceSha256": "50c839b29996dc64b21401e8423eabbb20f7bbb6b3da8a1eb935ef27db367636",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:03Z"
+    },
+    "story/20261104-157-momo-07-task-2-dialect-vector-capabilities-and-d": {
+      "key": "MOMO-175",
+      "id": "c27bd692-7fe4-4fc9-8032-c607e00246d5",
+      "sourceSha256": "ef2423c386c965f9fff8d8ba20bb092b2ba81bb2bae13f55ce4f365c39837d0b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:03Z"
+    },
+    "story/20261104-158-momo-07-task-3-vectorcolumn-and-typed-distance-e": {
+      "key": "MOMO-176",
+      "id": "763da2b6-a20f-4b26-b972-736de8a084ce",
+      "sourceSha256": "849c46383d7a6f60d7ecef5d68f9b57fceb751558277805fd711e01d9a41fbfd",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:03Z"
+    },
+    "story/20261104-159-momo-07-task-4-vector-index-declarations-and-val": {
+      "key": "MOMO-177",
+      "id": "935a620c-da99-4798-8fbe-d2a8740c7136",
+      "sourceSha256": "fc0e4fa3dfe8b67e0286570305898c4a0a6d43490e5c76955744ecf7c05fbb45",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:04Z"
+    },
+    "story/20261104-160-momo-07-task-5-postgresql-vector-ddl-round-trip": {
+      "key": "MOMO-178",
+      "id": "0990c2b2-7113-4a00-b597-5b22b087eaa0",
+      "sourceSha256": "8072b2d625b7caea89d981092f04ad51f9fefe5b44fc45d2549463ef3d1eddf8",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:04Z"
+    },
+    "story/20261104-161-momo-07-task-6-scoped-search-settings-exact-sear": {
+      "key": "MOMO-179",
+      "id": "326e2649-ad7c-4a78-933f-603f8ebca7bc",
+      "sourceSha256": "c340b25c45628c5dc03bef8bd62eecc6e25e31a8f513b09f5820cdf8c7fecfb0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:04Z"
+    },
+    "story/20261104-162-momo-07-task-7-explain-inspection-and-index-usag": {
+      "key": "MOMO-180",
+      "id": "e3ce258c-c940-40c0-857f-82c7a376ba57",
+      "sourceSha256": "ad981b2f70fe992f0b836d5eacc7b795563d5e56baeb9a74fe70583bcdbf89d9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:05Z"
+    },
+    "story/20261104-163-momo-07-task-8-pgx-binary-codecs-for-all-four-ve": {
+      "key": "MOMO-181",
+      "id": "e51693f5-6a08-4f1c-8b8d-78a456c1b2f3",
+      "sourceSha256": "606d378764a9d5386d2cc0ebcfe8c283390208c1e2c01f313bd86af14d28bb2f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:05Z"
+    },
+    "story/20261104-164-momo-07-task-9-postgresql-hybrid-search-full-tex": {
+      "key": "MOMO-182",
+      "id": "0ae2763f-8f87-456a-a759-07b6067c26d8",
+      "sourceSha256": "63d4a241f720c03c39c392cad6e3845921ba6e20e32b05824374bcc2252bfd17",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:06Z"
+    },
+    "story/20261104-165-momo-07-task-10-pinned-pgvector-versions-and-ver": {
+      "key": "MOMO-183",
+      "id": "edf05923-679b-4c3d-8e2a-9d62850aa244",
+      "sourceSha256": "1a1193f5369d4ec8d69541b6f90fd187a535c081267c55071c9a9b8928b409dd",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:06Z"
+    },
+    "story/20261104-166-momo-09-task-2-testhooks-the-hook-contract": {
+      "key": "MOMO-184",
+      "id": "bee1a78d-5919-4a06-a561-34e579737bd9",
+      "sourceSha256": "c03c80945ccb4197b3885df52f2a85f88b38924fcec51ab50c1034d1ca31746f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:06Z"
+    },
+    "story/20261104-167-momo-09-task-3-disabled-hook-allocation-budget-a": {
+      "key": "MOMO-185",
+      "id": "831648a5-0893-45d9-9bec-f10f5da1f84a",
+      "sourceSha256": "4a0c88ce367cef337e32d61c139b0b3bc507d7c3e1804cc392f4cce3123225a7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:07Z"
+    },
+    "story/20261104-168-momo-09-task-4-no-hidden-goroutines-and-no-opent": {
+      "key": "MOMO-186",
+      "id": "2bd8b40b-be32-4132-a539-5dd6b28c35fc",
+      "sourceSha256": "f1654726ea081b19e7c113802d37319b5e936ca222b6c31881f527a5c7c9324b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:07Z"
+    },
+    "story/20261104-169-momo-09-task-5-explicit-explain-and-explain-anal": {
+      "key": "MOMO-187",
+      "id": "163a4ed5-a354-48c2-ba53-fba9446f5ade",
+      "sourceSha256": "f748274793f3b2104592b7da06e71e82248aa54d5f0233c308dcdcdea7369a68",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:08Z"
+    },
+    "story/20261104-170-momo-09-task-6-tenant-scope-helper": {
+      "key": "MOMO-188",
+      "id": "7ea79da5-6e16-4952-9856-f33affac4165",
+      "sourceSha256": "6138c1c2baf184636353ba45edfb92c77b816a1cc1ba754a5fc6b0e77b1a27bd",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:08Z"
+    },
+    "story/20261104-171-momo-09-task-7-relation-loading-is-reported-to-h": {
+      "key": "MOMO-189",
+      "id": "cfe0afd3-dda1-483f-9438-1538fb8de244",
+      "sourceSha256": "b867ba3a1618f0606ea4c5bc75255f2f1b5f5314e8212bb97b2496a00e9cbae4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:08Z"
+    },
+    "story/20261104-172-momo-09-task-8-momotest-per-test-transactions-an": {
+      "key": "MOMO-190",
+      "id": "06fb4fb4-4fa5-43d4-aa41-0b13bd8ae1bb",
+      "sourceSha256": "9e10f63290a7a57d496f357e8e61e5144688550545d994dbf73d42132d21e82b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:09Z"
+    },
+    "story/20261104-173-momo-09-task-10-index-usage-assertion": {
+      "key": "MOMO-191",
+      "id": "69079e9e-e52a-4760-b87b-9236bf089f96",
+      "sourceSha256": "11d589af0a17c6e6758e94e1ef7c318f5d30ba7c079988369ee8d8e0243f6550",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:09Z"
+    },
+    "story/20261104-174-momo-09-task-11-momolog-the-slog-hook": {
+      "key": "MOMO-192",
+      "id": "f9f44a09-3f26-40e5-819a-a53042614c22",
+      "sourceSha256": "8e718e95337076799d1c9a33ebbf3f1891483c7b2bed8520ae95fbc50e1d0e89",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:09Z"
+    },
+    "story/20261104-175-momo-09-task-12-n-1-detector": {
+      "key": "MOMO-193",
+      "id": "59dcf327-ede3-487e-bd21-c716d7734b60",
+      "sourceSha256": "cbfeadd3c75a27efa9018fd8a8e3bc068b94ff92afa204ccf195027bd5c263e6",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:10Z"
+    },
+    "story/20261104-176-momo-09-task-13-slow-query-hook-with-opt-in-plai": {
+      "key": "MOMO-194",
+      "id": "a2c3e96e-c71c-4845-a304-7bc6deca4dd6",
+      "sourceSha256": "22685f5e099c410871687bee62472a881206df5076732d693a3c152c4e171762",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:10Z"
+    },
+    "story/20261104-177-momo-09-task-14-bounded-memory-streaming": {
+      "key": "MOMO-195",
+      "id": "8c81be33-8ab7-40a8-ac98-abe08c884b3b",
+      "sourceSha256": "973b448496e4a4a57bbd25540968ea15689ef122deb350c62a8c0c5cacbbc826",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:11Z"
+    },
+    "story/20261104-178-momo-09-task-15-otelmomo-module-spans": {
+      "key": "MOMO-196",
+      "id": "8db0dcfd-b394-4a8f-b899-2c60eed8944a",
+      "sourceSha256": "519faa5f1ac345e7f372a16029706ffd172199e2d324203152065257e1431024",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:11Z"
+    },
+    "story/20261104-179-momo-09-task-16-otelmomo-metrics": {
+      "key": "MOMO-197",
+      "id": "9a1073c6-a979-4b89-afb7-16da6137fedd",
+      "sourceSha256": "bae4a9265628e2500f3a86f1a8d67ee693d453e71dae726994951cd416615a39",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:11Z"
+    },
+    "story/20261104-180-momo-03-task-15-testopen-sqlite-opener-its-each": {
+      "key": "MOMO-198",
+      "id": "4056278c-e0ba-485d-bd6c-fcdcdaf8573b",
+      "sourceSha256": "04d9e671a02e2d181f75a9e4d58a9f7e68d6f7193d742517094e4347716a7074",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:12Z"
+    },
+    "story/20261104-181-momo-03-task-16-error-classification-for-sqlite": {
+      "key": "MOMO-199",
+      "id": "b28d08b6-9cae-4ca9-944c-3b810c14e198",
+      "sourceSha256": "e349e2b4e4d253f7db750cbf2767ad2ba9067267779a558268321c393405ffb3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:12Z"
+    },
+    "story/20261104-182-momo-03-task-17-sqlite-adapter-core-mattn-sqlite": {
+      "key": "MOMO-200",
+      "id": "165b232a-623f-42ca-80f6-63ab60359f98",
+      "sourceSha256": "803945b4c07c2b65b378015675f97e40a0e01c1af752560c69be4dac7f4cf810",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:13Z"
+    },
+    "story/20261104-183-momo-03-task-18-sqlite-transaction-isolation-and": {
+      "key": "MOMO-201",
+      "id": "50bccc4c-7eaf-4f03-bad9-f9997330112e",
+      "sourceSha256": "cbd899e51701825498e365ff044af6455ab4f303d39faa80235e9522e022405f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:13Z"
+    },
+    "story/20261104-184-momo-03-task-19-sqlite-pinned-connections-pool-s": {
+      "key": "MOMO-202",
+      "id": "83dd8d43-c402-4a89-b18f-516246717fa5",
+      "sourceSha256": "0b35a4080a86e4d70bc3f0ccfbe0d4bfa78bc131e6d613734bbfd1e3ff9dd30b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:13Z"
+    },
+    "story/20261104-185-momo-03-task-20-sqlite-load-extension-is-refused": {
+      "key": "MOMO-203",
+      "id": "da3f9e29-ad3f-47b0-839b-0dba092e0238",
+      "sourceSha256": "8318da58e801d2719e8e785a9f47e1eb4099a736320ec7f2806aee47927e3230",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:14Z"
+    },
+    "story/20261104-186-momo-03-task-21-structured-error-round-trip-for": {
+      "key": "MOMO-204",
+      "id": "e543d511-8212-4069-862b-7a1e45c6fc53",
+      "sourceSha256": "ccc87621986575b66ead514172fd7668a115776a56c26c9548cb90e8bdb04b59",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:14Z"
+    },
+    "story/20261104-187-momo-03-task-22-pure-go-sqlite-adapter-modernc-n": {
+      "key": "MOMO-205",
+      "id": "da8645dc-582e-4414-bc69-b124c44fd2a6",
+      "sourceSha256": "ee0086e96d9edc84bafd737e89e94113eacd34bf64804c9911bfa4e5af4ca304",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:14Z"
+    },
+    "story/20261104-188-momo-03-task-23-pure-go-build-proof-s-89": {
+      "key": "MOMO-206",
+      "id": "7aacb3d7-4329-47b9-814e-53545d9bf51a",
+      "sourceSha256": "db7eb5c89c1af7428cecc678a7fa23675a6f95615f0d4bd80edd64e76e3b2092",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:15Z"
+    },
+    "story/20261104-189-momo-03-task-24-sqlite-round-trip-through-the-pu": {
+      "key": "MOMO-207",
+      "id": "d511e0f6-eb56-423b-abc3-986036af294a",
+      "sourceSha256": "95018651bf7f251010c9042e3e95feec3a11221776737ac2d359b698a012fa72",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:15Z"
+    },
+    "story/20261104-190-momo-03-task-25-document-process-wide-effects-an": {
+      "key": "MOMO-208",
+      "id": "ec2b07be-d8fb-4a8c-a2dc-18cf6a81c080",
+      "sourceSha256": "832aeb12f72c66149aad9a13cb68e5ee2a2f2ae002adc980504aab4626ac82f4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:16Z"
+    },
+    "story/20261104-191-momo-03-task-26-final-gate-for-the-drivers-plan": {
+      "key": "MOMO-209",
+      "id": "e19b8dba-d8f7-49de-adf2-601bb4321351",
+      "sourceSha256": "df85568ee7d90a351550d0f735870edf02f583e8281383b9b24c322cd1fc09d1",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:16Z"
+    },
+    "story/20261104-192-momo-04-task-33-sqlite-inspection": {
+      "key": "MOMO-210",
+      "id": "ba530117-99b5-4971-8ef4-f891306447e3",
+      "sourceSha256": "c3dd77e2929797f5a4fc999a842a934296ac7c80b145084aafa56133e6b6bf26",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:18Z"
+    },
+    "story/20261104-193-momo-04-task-34-sqlite-rendering-native-alter-ve": {
+      "key": "MOMO-211",
+      "id": "4cb061ef-f517-4479-8ba0-8d9618f3380c",
+      "sourceSha256": "e0ebadff4b810d9a304ce39ff5859aabb1b8a3f5142802a19d0ca1542ce1409a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:18Z"
+    },
+    "story/20261104-194-momo-04-task-35-sqlite-12-step-rebuild": {
+      "key": "MOMO-212",
+      "id": "14370eea-b3cc-43e3-9ba1-0bbd00471cbe",
+      "sourceSha256": "eb3fd91ee6e6d361def2f1dae3c79d246991d1d5d9ba7b182bbc270d7fa448cd",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:19Z"
+    },
+    "story/20261104-195-momo-04-task-36-sqlite-session-setup-and-migrati": {
+      "key": "MOMO-213",
+      "id": "4366df56-e389-4f0b-8aac-b38ca7576892",
+      "sourceSha256": "768a5f7423882e1498a50eb2cf0e0d42ac1c4d3f03d051edb8be268882e4c3f9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:19Z"
+    },
+    "story/20261104-196-momo-07-task-11-sqlite-vec-loading-metrics-and-a": {
+      "key": "MOMO-214",
+      "id": "91300f7e-315d-40a9-a928-4735322ca6de",
+      "sourceSha256": "4fa04bf8c4a58924f0f9989a9ed96c26fdd77ca385ca55af082bc37b4345fa2f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:20Z"
+    },
+    "story/20261104-197-momo-07-task-12-vector-documentation": {
+      "key": "MOMO-215",
+      "id": "6df0ac47-60d6-4859-a6ad-996f51c005a4",
+      "sourceSha256": "24e9b3c0012c9f82d88eb20e988333b904ccaea1cb23f86ff81d8d43f4bf9685",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:20Z"
+    },
+    "story/20261104-198-momo-09-task-9-momotest-fixtures-and-ephemeral-s": {
+      "key": "MOMO-216",
+      "id": "0068061d-17a5-4c5d-a02e-ef0ccab295b4",
+      "sourceSha256": "e9986dd9b71aa0102290b0fbbe5117601e2facbba3be6486b5168d9a36c647ed",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:20Z"
+    },
+    "story/20261104-199-momo-08-task-1-mysql-and-mariadb-dialect-flavors": {
+      "key": "MOMO-217",
+      "id": "9e6effeb-0c0a-4ec7-8f4e-8c84df257167",
+      "sourceSha256": "a389bd7b327650c04789da61a485c52f16200c3f4a03947fc242d5200c05aa3f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:21Z"
+    },
+    "story/20261104-200-momo-08-task-2-go-sql-driver-adapter-error-class": {
+      "key": "MOMO-218",
+      "id": "b7e72d69-a7ed-4825-b672-b6aa4bca4b26",
+      "sourceSha256": "b4e2c69a11d55f103b2c54f661e5b59a086e6c9669a084877d8b473ddf72872e",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:21Z"
+    },
+    "story/20261104-201-momo-08-task-3-writes-on-mysql-generated-keys-up": {
+      "key": "MOMO-219",
+      "id": "bd8fe13a-c98f-4dea-9900-0c36018fa948",
+      "sourceSha256": "982cfaa31261bb70abebedbeb7a5eec2ef638aa9cb410399b2000bd2df70deb7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:22Z"
+    },
+    "story/20261104-202-momo-08-task-4-locking-savepoints-isolation-and": {
+      "key": "MOMO-220",
+      "id": "2d003c5b-562a-4c8f-8eb7-7a6d26b8c7ab",
+      "sourceSha256": "1ffe79f16301d00296d92ebacac99753acc0e2b7629d154a1e16ffdcd5216508",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:22Z"
+    },
+    "story/20261104-203-momo-08-task-5-migrate-mysql-inspection-and-rend": {
+      "key": "MOMO-221",
+      "id": "1b965f58-1a19-408e-8781-cc980c597c91",
+      "sourceSha256": "372a4705f05d5bfd7a589e3c223778b92f7bd3a996d271664b24ef15fae4710e",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:22Z"
+    },
+    "story/20261104-204-momo-08-task-6-migrate-mysql-execution-get-lock": {
+      "key": "MOMO-222",
+      "id": "100b8e3e-e76a-4773-b711-052697155852",
+      "sourceSha256": "6b56bef7292c41ef01912b693b399eb5afc3fcafa79538d61f8926b871717476",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:23Z"
+    },
+    "story/20261104-205-momo-08-task-7-mariadb-vector-and-mysql-vector-s": {
+      "key": "MOMO-223",
+      "id": "184950a2-9137-4603-b2f0-93eac97b9a04",
+      "sourceSha256": "a12e6c2e26c92be8951701c444d78121172e62131cc2184989e8d0e07e032cc5",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:23Z"
+    },
+    "story/20261104-206-momo-08-task-8-pinned-mysql-and-mariadb-services": {
+      "key": "MOMO-224",
+      "id": "fafbdd41-eb38-40fc-b539-7d42b2b27752",
+      "sourceSha256": "716e7167a495c7abae3df91a2eed1281162537cfc3374d7c8a7c855f51232ec9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:24Z"
+    },
+    "story/20261104-207-momo-08-task-9-mysql-documentation-and-capabilit": {
+      "key": "MOMO-225",
+      "id": "41464bb2-eac5-4576-9933-38cbb965aece",
+      "sourceSha256": "e47527db791976ca22f6b580f5978b3b0ebf9eda026dec57b8cf742dce70b435",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:24Z"
+    },
+    "story/20261104-208-momo-10-task-1-integration-module-with-pinned-to": {
+      "key": "MOMO-226",
+      "id": "52a144df-38e7-48e2-a75e-98f5654a6080",
+      "sourceSha256": "c05434d2dc48879a73ee58513f15d9427131a59d501d5350bbc64dce2ce66fe3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:24Z"
+    },
+    "story/20261104-209-momo-10-task-2-shared-api-helpers-keyset-cursors": {
+      "key": "MOMO-227",
+      "id": "48006252-d8a0-4152-84d7-144db7cba282",
+      "sourceSha256": "18d085f2f1e1225b557ad8a1fdc230c95626fff23db15837ca042da68e13fee9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:25Z"
+    },
+    "story/20261104-210-momo-10-task-3-viz-edge-model-from-models-and-fr": {
+      "key": "MOMO-228",
+      "id": "b91be900-8362-4a6e-a208-01616679882c",
+      "sourceSha256": "8e7b02041941f566c7abcb97865788698c80dab91ada24ec0f6f7c56f86f6f8d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:25Z"
+    },
+    "story/20261104-211-momo-10-task-4-mermaid-renderer-golden": {
+      "key": "MOMO-229",
+      "id": "6c559042-11ce-4ded-9419-2c5747ea6a58",
+      "sourceSha256": "3256d539aa3c9568bb78dae30e607161d3f917311c405a77e947e2b89b4932ec",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:25Z"
+    },
+    "story/20261104-212-momo-10-task-5-graphviz-dot-renderer-and-the-tes": {
+      "key": "MOMO-230",
+      "id": "5080b001-4066-4311-801d-b877cb9035fa",
+      "sourceSha256": "ba44b6fe2764d8f596f0a1349acf36827ffba326a55d46d7caee8a6ba2d1a56f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:26Z"
+    },
+    "story/20261104-213-momo-10-task-6-viz-plugin-and-the-momo-viz-comma": {
+      "key": "MOMO-231",
+      "id": "f9aa23b6-3f7c-477e-8650-fc89af05912f",
+      "sourceSha256": "e8d4fc7793c567ac7e73e518a93b917dbfc7548436d2b501b149b9cdef0ce6d2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:26Z"
+    },
+    "story/20261104-214-momo-10-task-7-graphql-sdl-generator-golden": {
+      "key": "MOMO-232",
+      "id": "24380668-eccb-4a13-abd4-d484afd2ea25",
+      "sourceSha256": "b509295fe19bda49d3789ea92ddf53c0e15ca374e9c776ad365c8ec6ba534e01",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:27Z"
+    },
+    "story/20261104-215-momo-10-task-8-graphql-go-glue-and-gqlgen-config": {
+      "key": "MOMO-233",
+      "id": "e5d48be7-1366-43f9-be67-8417db765754",
+      "sourceSha256": "09838d9b4733163061c012345e8e35b66fb2c558d099743609b86153c85febf7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:27Z"
+    },
+    "story/20261104-216-momo-10-task-9-graphql-server-end-to-end-with-ba": {
+      "key": "MOMO-234",
+      "id": "2425a70e-8871-44bc-a99c-ff1dae42f1d7",
+      "sourceSha256": "29c6d934a5d2bfa5be4023ad264f001bf7e5679253217855241086df9f7953b0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:27Z"
+    },
+    "story/20261104-217-momo-10-task-10-grpc-protobuf-emitter-golden": {
+      "key": "MOMO-235",
+      "id": "86070916-007c-4930-94fd-14579013ec8b",
+      "sourceSha256": "5731c6748691f479734ef0083fcd6f436798b934ff85ee0d566b721feea80f22",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:28Z"
+    },
+    "story/20261104-218-momo-10-task-11-field-number-lock-file": {
+      "key": "MOMO-236",
+      "id": "f055cda4-67a7-433b-8202-122ef0e6473f",
+      "sourceSha256": "6faacbb639ba558d939ed2f85f945fd5259ffd36198c8b5bc96ebad48ff2b8b0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:28Z"
+    },
+    "story/20261104-219-momo-10-task-12-protoc-compile-generated-go-stub": {
+      "key": "MOMO-237",
+      "id": "630990da-3552-45e8-8013-5022255d5afe",
+      "sourceSha256": "f3f595405fb1f612bb64ada4f9e745fa6e2a92323f1ed67c7512ce687f75ae76",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:28Z"
+    },
+    "story/20261104-220-momo-10-task-13-openapi-3-1-document-golden": {
+      "key": "MOMO-238",
+      "id": "755adccf-02c3-4d51-b507-1ccd0dfe1db5",
+      "sourceSha256": "0cbb84ffbac803845242782e91cd5b4cb4d9039dc808d1c85a34726ee8fb57a1",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:29Z"
+    },
+    "story/20261104-221-momo-10-task-14-openapi-handlers-and-testopenapi": {
+      "key": "MOMO-239",
+      "id": "b24403f8-bce8-4092-ac75-2e9e9aedacaf",
+      "sourceSha256": "7c2bfc6eb9d18429691d45746b36f908e396d7c708010873de203bbdeea9948f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:29Z"
+    },
+    "story/20261104-222-momo-10-task-15-plugin-registration-from-momo-ya": {
+      "key": "MOMO-240",
+      "id": "0c88cfa6-3a4a-4d40-8825-bd06706cd490",
+      "sourceSha256": "96834b58564c0f225e15945d00de3ed53065574bbc28c355b1dbad59654a9206",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:29Z"
+    },
+    "story/20261104-223-momo-10-task-16-gate-for-the-ecosystem-generator": {
+      "key": "MOMO-241",
+      "id": "8585543e-5401-4605-b0e8-a643bc634ab0",
+      "sourceSha256": "03efc78ff3bc96152239fb69b0e20f65117a614d17c17809b8808727b1cbb0aa",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:30Z"
+    },
+    "story/20261104-224-momo-11-task-1-import-report-and-model-emitter": {
+      "key": "MOMO-242",
+      "id": "9cd8c251-106c-4ba9-9d71-32f07130d367",
+      "sourceSha256": "f909f535c1f4ce67470da41c203fba738c62f737670b91bbceeff579f8a2a2f3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:30Z"
+    },
+    "story/20261104-225-momo-11-task-2-gorm-static-reader-and-fixture-mo": {
+      "key": "MOMO-243",
+      "id": "a04640db-e80a-469d-bac5-2b92c4e38b32",
+      "sourceSha256": "3845cc4f3a294bdad8d831f426f2f8b89156e4b0633c1c3f76e11abfc622f659",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:31Z"
+    },
+    "story/20261104-226-momo-11-task-3-bun-static-reader-and-fixture-mod": {
+      "key": "MOMO-244",
+      "id": "0521b7df-43b8-459a-8b82-39d7ccb4857b",
+      "sourceSha256": "f122188a12e78e450dae91056cb367a5fd702ac84accc0589fb90d112b26c4c5",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:31Z"
+    },
+    "story/20261104-227-momo-11-task-4-ent-static-reader-and-fixture-mod": {
+      "key": "MOMO-245",
+      "id": "72f1eb1e-f1d9-4e8e-82ac-29ab184e0c08",
+      "sourceSha256": "2217fc4b84832b42fd904d2f9e4771dee8bda82ad1ce23b1521da1d2be373074",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:31Z"
+    },
+    "story/20261104-228-momo-11-task-5-momo-import-gorm-bun-ent-command": {
+      "key": "MOMO-246",
+      "id": "0a460208-fa32-47c1-aa80-82eacfee6027",
+      "sourceSha256": "9e8980c3914e051d70b1e91be945f757d06446b87b9f652e94d0a3a6a9d8cc67",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:32Z"
+    },
+    "story/20261104-229-momo-11-task-6-type-mapping-for-generate-from-db": {
+      "key": "MOMO-247",
+      "id": "b7b4f161-f298-4b1f-8060-5315d558eed5",
+      "sourceSha256": "14ee8c38efe44c525e64585d5b50132338bdc1788faf44db27862690f69710c8",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:32Z"
+    },
+    "story/20261104-230-momo-11-task-7-generate-from-db-emit-and-round-t": {
+      "key": "MOMO-248",
+      "id": "7a8d31d4-d056-4d86-bfe7-b35d3e5d80c4",
+      "sourceSha256": "755b00e2311ed96e9682cca65b779fbd8e054e6d8ab4b6cebcb593fac23eccaf",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:33Z"
+    },
+    "story/20261104-231-momo-11-task-8-history-import-framework": {
+      "key": "MOMO-249",
+      "id": "992401d1-e117-4154-aa1e-ffb43f16e85f",
+      "sourceSha256": "1bb3a478dfa974f1fd94b6c4a828265b7a8201aba5a11c594f359c5e6975bf21",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:33Z"
+    },
+    "story/20261104-232-momo-11-task-9-atlas-directory-importer-and-the": {
+      "key": "MOMO-250",
+      "id": "f5f93774-45da-4973-b630-e8494dfdd61e",
+      "sourceSha256": "a34d940b86f794724dc6b0ac1da476acce8f8186e278a75349440b0f317f88eb",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:33Z"
+    },
+    "story/20261104-233-momo-11-task-10-goose-importer": {
+      "key": "MOMO-251",
+      "id": "ce8ab12d-422e-437e-8031-903dc9b3abc2",
+      "sourceSha256": "47185821c9856e4d8b220a78ac28a645096410440d557ca2d481c2edadd632b0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:34Z"
+    },
+    "story/20261104-234-momo-11-task-11-golang-migrate-importer": {
+      "key": "MOMO-252",
+      "id": "310ffd6e-1d34-4d42-8aec-0dd759dfee78",
+      "sourceSha256": "e3184a6159840fd77822617af6e818639aa7278fcb2bb0d943fad60f533bf0b4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:34Z"
+    },
+    "story/20261104-235-momo-11-task-12-bun-migration-history-importer": {
+      "key": "MOMO-253",
+      "id": "fe59c6c1-373d-47c6-a3f4-3a96125679a1",
+      "sourceSha256": "ba058110856902442b0184b4ab243b6a8eabf86caace0f60705e8c72e281b349",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:35Z"
+    },
+    "story/20261104-236-momo-11-task-13-go-function-migrations": {
+      "key": "MOMO-254",
+      "id": "c4186d10-63f4-4da3-a029-345ec5c9af77",
+      "sourceSha256": "558f065461549bffd8731c4a6c5304384a512ee01919b470f18992a2ede46403",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:35Z"
+    },
+    "story/20261104-237-momo-11-task-14-migration-guides-for-gorm-bun-an": {
+      "key": "MOMO-255",
+      "id": "e09c9643-7db5-46f8-992c-d183e335579b",
+      "sourceSha256": "c39c15bc754617bbdc1eb46ecc839449eb8830968206f8014db5ce1f8bb26dbe",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:35Z"
+    },
+    "story/20261104-238-momo-11-task-15-guide-section-completeness": {
+      "key": "MOMO-256",
+      "id": "aff402af-789c-4211-b478-0b566320c100",
+      "sourceSha256": "07b46e8619e683e4cfb0061277dd284e63687edf037b176fdc49b16cd4816ba7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:36Z"
+    },
+    "story/20261104-239-momo-12-task-1-bench-module-pinned-dependencies": {
+      "key": "MOMO-257",
+      "id": "a9c94e12-1f5f-40f6-82b8-fb23c5e87e37",
+      "sourceSha256": "e653e9e0c37df88219cff2731b6e8544b9e985bdc71d1bc5f05fec41dab22a50",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:36Z"
+    },
+    "story/20261104-240-momo-12-task-2-workload-definitions-canonical-re": {
+      "key": "MOMO-258",
+      "id": "8bb1839a-93f8-4cfa-86c3-2adf52881f36",
+      "sourceSha256": "a73f4abd8a379db30b26f7e40543226301f1c21d01f59364b30c93aeac5cd00a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:37Z"
+    },
+    "story/20261104-241-momo-12-task-3-handwritten-pgx-and-database-sql": {
+      "key": "MOMO-259",
+      "id": "4ae89b57-21b8-40b6-97ed-207ef177f886",
+      "sourceSha256": "51e5786c242c6d24726a8754fa6398423bd0650d878f3eb701c7711c21068b48",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:37Z"
+    },
+    "story/20261104-242-momo-12-task-4-momo-and-gorm-adapters": {
+      "key": "MOMO-260",
+      "id": "7ec8cfde-a2f8-4460-b4ff-645bcdbbb8b3",
+      "sourceSha256": "67eb036518c1cddc11b82366eccc06d9eb09bca73167b71eaf15d8a6316c2a7b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:37Z"
+    },
+    "story/20261104-243-momo-12-task-5-ent-and-bun-adapters-and-testbenc": {
+      "key": "MOMO-261",
+      "id": "df2070c8-739a-4700-a852-840d341b0a83",
+      "sourceSha256": "4f85bb7cfb3754953c16fe3f97cfce8f086a2457ccf3407fb7747ed5c2b7a15f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:38Z"
+    },
+    "story/20261104-244-momo-12-task-6-orm-only-microbenchmarks-with-p50": {
+      "key": "MOMO-262",
+      "id": "b8f6c9de-9a5b-4772-be45-d30c4fad8d88",
+      "sourceSha256": "69bce26b79fd1145ba99c25223dbf31e854dfd9d62a2c2e043eb9ec1c93132e5",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:38Z"
+    },
+    "story/20261104-245-momo-12-task-7-real-database-mixed-workload-with": {
+      "key": "MOMO-263",
+      "id": "5ebe1007-f23b-484f-b0dc-100eb59573e8",
+      "sourceSha256": "6e942c12c3c21af3f8199179dc265e9068c0b4ec9a9d07b3d2057dc9eaf75962",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:38Z"
+    },
+    "story/20261104-246-momo-12-task-8-bulk-insert-paths-chunked-values": {
+      "key": "MOMO-264",
+      "id": "8e89b798-6774-4581-9d94-06754e5bc6db",
+      "sourceSha256": "41d3ee24864f35d1044b76f093484dcc66f305a95910bbfd65281ff74cdc19cb",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:39Z"
+    },
+    "story/20261104-247-momo-12-task-9-recall-matched-vector-benchmarks": {
+      "key": "MOMO-265",
+      "id": "e6580db3-6cdb-4148-9975-435875748260",
+      "sourceSha256": "0399b547455fd47ae48b71be89377b47e895ea69f2dbff73dafcba0a8e97e0e7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:39Z"
+    },
+    "story/20261104-248-momo-12-task-10-generated-code-size-and-compile": {
+      "key": "MOMO-266",
+      "id": "67612f87-debd-4ed6-bd38-ce02abf4e347",
+      "sourceSha256": "99e37bdccfd78a316b16fbbb9cb0525ab4746dabd598e7642529a87eb9e9db70",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:39Z"
+    },
+    "story/20261104-249-momo-12-task-11-reproducible-make-bench-results": {
+      "key": "MOMO-267",
+      "id": "7bedc49d-8197-4367-9d56-a84701a3c8fe",
+      "sourceSha256": "b660e803c6214bea28ff22d46ba865c4a54cf3cfb967589596c04e470cbf7d89",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:40Z"
+    },
+    "story/20261104-250-momo-12-task-12-allocation-gate-in-ci-with-bench": {
+      "key": "MOMO-268",
+      "id": "c77fd805-bb7b-4812-afe5-fd5706494989",
+      "sourceSha256": "7ef28a286bc8e5716bc47c3d436c1bd3a0d54220f90d4887134ce05bb2910b3f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:40Z"
+    },
+    "story/20261104-251-momo-13-task-1-docs-toolchain-pins-and-dependabo": {
+      "key": "MOMO-269",
+      "id": "ee2cbfd3-6f74-44e0-a6ac-925a6e27e9fb",
+      "sourceSha256": "c6c92fe7573dee25b4a7bc0dd2dcd375d834bc0fadc253d798bbe655cf3d98d9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:41Z"
+    },
+    "story/20261104-252-momo-13-task-2-mkdocs-configuration-navigation-a": {
+      "key": "MOMO-270",
+      "id": "67889557-9612-4d93-a360-edfe0ceb6bb0",
+      "sourceSha256": "6d54b935000bff638a896f01900df933ebf31dcf7f764a01205f2a18efa540c6",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:41Z"
+    },
+    "story/20261104-253-momo-13-task-3-runnable-examples-run-through-tes": {
+      "key": "MOMO-271",
+      "id": "cee3fc9b-a4ea-486f-8ff8-61d5b0c3773d",
+      "sourceSha256": "d566414aee29d32b8fb84160b87aa79f11d0cefb82af11a40f0e36136d2fc954",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:41Z"
+    },
+    "story/20261104-254-momo-13-task-4-core-documentation-pages-and-the": {
+      "key": "MOMO-272",
+      "id": "29ec0a95-ca98-4e36-b8ee-9d9bf6dbe765",
+      "sourceSha256": "f98205243ea3c100f34aa6589e1ab0319f84e84ba8e4380079707cde09e24d3b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:42Z"
+    },
+    "story/20261104-255-momo-13-task-5-compile-and-run-every-go-code-blo": {
+      "key": "MOMO-273",
+      "id": "afd5e053-37e7-468e-b707-5269a567eeb8",
+      "sourceSha256": "8f0ef0ea55cfebf8b1b3512cd8108eaa10e311d1252fc01bc644686567d61b02",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:42Z"
+    },
+    "story/20261104-256-momo-13-task-6-llms-txt-llms-full-txt-and-raw-ma": {
+      "key": "MOMO-274",
+      "id": "082922d7-bfeb-4b81-a311-0fb0ffb5090b",
+      "sourceSha256": "af85f3137e9f5904b0e1e1eac386272b2c0279fbab3557d0fb5834c9cd150551",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:42Z"
+    },
+    "story/20261104-257-momo-13-task-7-agent-usage-guide-and-the-agents": {
+      "key": "MOMO-275",
+      "id": "bbfe23bf-bb94-48f7-8d17-38339327091f",
+      "sourceSha256": "280583eadcd19838b9997acbd495fedbbe3f87fed953257c61e1c5b448356796",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:43Z"
+    },
+    "story/20261104-258-momo-13-task-8-docs-workflow-with-mike-versionin": {
+      "key": "MOMO-276",
+      "id": "0fe44797-23c4-42fa-a163-8b2ccd01c6a5",
+      "sourceSha256": "b6c79acee265886b4ea54b97f28d1938d8c87a7b851dfcbc13e28f0c107219a8",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:43Z"
+    },
+    "story/20261104-259-momo-13-task-9-plan-gate-and-github-pages-source": {
+      "key": "MOMO-277",
+      "id": "e133973b-1112-407d-ab08-2fbc8ce693f5",
+      "sourceSha256": "9a537f04b7e02bab758e8fb3641bbb1d3b355248351caf865d3f2dfd711e90f7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:44Z"
+    },
+    "story/20261105-cli-let-users-run-custom-generator-plugins-exported-cli": {
+      "key": "MOMO-278",
+      "id": "3a39cf1a-390d-4980-a1d6-ae2d223a3990",
+      "sourceSha256": "8387867baf55ab38d70adff649bc6ae13d5384f52808f62346e3e05ee2fecdbc",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:44Z"
+    },
+    "story/20261105-generate-check-reports-crlf-checkouts-as-stale-on-windows": {
+      "key": "MOMO-279",
+      "id": "7dc45f50-c04d-4b1c-b2fb-adf3f5ec3036",
+      "sourceSha256": "5664a2c20575aba4fad6c1865b0a563d854a6213fe6cc5168b0bd91e8e582786",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:44Z"
+    },
+    "story/20261105-generator-emits-vectorcolumn-for-vector-fields": {
+      "key": "MOMO-280",
+      "id": "d8503270-323c-4c23-8337-daddb89a6d08",
+      "sourceSha256": "7752a80121afbd1c596993a0db2e511265fe69a659429750ce0b044ddd2b95da",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:45Z"
+    },
+    "story/20261105-getting-started-readme-for-v0-1-0": {
+      "key": "MOMO-281",
+      "id": "c245c617-586c-4350-a7ab-38bb0a926830",
+      "sourceSha256": "dd23846225d155d9ae07f18eeb5d6460b575c7b61231fc73e0c70e9df81b7227",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:45Z"
+    },
+    "story/20261105-migrate-phantom-check-expression-drift-after-applying-a": {
+      "key": "MOMO-282",
+      "id": "e75e0709-ee15-4a12-a33a-d28fb9e2f8fd",
+      "sourceSha256": "4615c412c84ba76c0804e3eb47044edc06c63821136840b85f85c20157706301",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:46Z"
+    },
+    "story/20261105-momo-04-drift-detects-out-of-band-view-trigger-and-policy": {
+      "key": "MOMO-283",
+      "id": "65018bdc-48d3-427d-98b0-3c4e5587cadb",
+      "sourceSha256": "f998cafb943db877133cef4950ef8b97acde22a8bb26e58d4c724e6a46787d49",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:46Z"
+    },
+    "story/20261105-momo-07-support-hnsw-scan-mem-multiplier-search-setting": {
+      "key": "MOMO-284",
+      "id": "8e78dc3c-f51c-48bb-82e9-90675da7438f",
+      "sourceSha256": "990527aea46695210022d0ea8250bfb600dd5f6d6d22855e50660dcb960b3725",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:46Z"
+    },
+    "story/20261106-apply-creates-the-history-table-and-meta-row-even-when": {
+      "key": "MOMO-285",
+      "id": "52ffab55-46b3-40eb-882a-d1ad74c3969d",
+      "sourceSha256": "1d20349517aec35092b47d2cff9418d37b0ccdc7c55d1ff4738a8aee04bedb26",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:47Z"
+    },
+    "story/20261106-apply-does-not-run-chain-and-fork-checks": {
+      "key": "MOMO-286",
+      "id": "82694222-4276-4444-b449-7ed82d71f83d",
+      "sourceSha256": "458c251ca93429e0fa4003ef36c96e959b611a7402b360de90230a5690b66ef2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:47Z"
+    },
+    "story/20261106-combine-scoped-options-and-nested-loaders-on-one-relation": {
+      "key": "MOMO-287",
+      "id": "f7b36d4c-0a0a-412c-91db-8f017005fa5a",
+      "sourceSha256": "0e3eeaa494e493d3ec5190544c9f6e301054df7dae1b7eeba45e1aaf56857677",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:47Z"
+    },
+    "story/20261106-conditional-upsert-follow-ups-sqlite-target-literals-excluded-in-target": {
+      "key": "MOMO-288",
+      "id": "1aa2bdb1-a139-4463-a3dd-f3642d7a0511",
+      "sourceSha256": "ee7afbf85b8466e12d58a58b64ce0fcb107a964068e9a447fb2ee3f6918c94a7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:48Z"
+    },
+    "story/20261106-conditional-upsert-where-on-on-conflict-target-and-do-update": {
+      "key": "MOMO-289",
+      "id": "221ad872-c219-4d5e-ba34-346b9c9dcf7b",
+      "sourceSha256": "01fab14fc634d49292340824dba15be589dde5aa33b6762f7625fa515a9e0b31",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:53Z"
+    },
+    "story/20261106-diff-marks-a-whole-file-no-transaction-when-it-has-a": {
+      "key": "MOMO-290",
+      "id": "ef416d0d-b7b3-4bda-a8cf-4064b44cbaa4",
+      "sourceSha256": "d085fc69ef78e32b509eb330fd41bf77a1e069e0a4159b7f4ae6081d3c644b42",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:54Z"
+    },
+    "story/20261106-force-unlock-is-a-no-op-for-every-dialect": {
+      "key": "MOMO-291",
+      "id": "afdb6def-a2b9-486d-a151-8be2bf75ef66",
+      "sourceSha256": "b332d543182e65189d6d5fe1f5134a725c3f7bd9a38e61b3a5d20a2171a3a010",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:54Z"
+    },
+    "story/20261106-generate-meta-for-projection-structs": {
+      "key": "MOMO-292",
+      "id": "511bd875-1cf7-45d9-aa1c-627fc245dfd5",
+      "sourceSha256": "4a366ff53f62473b6535c0e08b558fbbf4b1673ffbcaa381c7e041c3f6921a0f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:55Z"
+    },
+    "story/20261106-graph-writes-polish-soft-delete-findorcreate-bulk-children": {
+      "key": "MOMO-293",
+      "id": "5e552294-bf95-4a97-9344-8d778e2bfc6d",
+      "sourceSha256": "8a59fd7322e67357e7d952d6bab052545fb7dbc4534e04702debfa7566f65d9d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:55Z"
+    },
+    "story/20261106-history-error-column-is-not-url-redacted-and-url-is-visible": {
+      "key": "MOMO-294",
+      "id": "6a1ba9dc-277d-47be-98e0-713b36ea25af",
+      "sourceSha256": "02494d34d7d3e53f8f3ea3a19ca5a839e955acbf530f05d23a396de68626d9af",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:56Z"
+    },
+    "story/20261106-index-concurrently-is-ignored-by-migrate-diff": {
+      "key": "MOMO-295",
+      "id": "0dd58db1-a314-498b-886e-a94e2e4bded7",
+      "sourceSha256": "adc2af8e133e1bd40a4a798188a9cb33da5f30196bec810895577e214bf27c1b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:56Z"
+    },
+    "story/20261106-index-drop-constraint-drop-unique-and-check-are-not-flagged": {
+      "key": "MOMO-296",
+      "id": "1f740511-c9a4-4b67-b8c4-716df299c301",
+      "sourceSha256": "5544bd2b53641550766c677971517cee7834bac7cc800f3d980eb4284df6887d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:56Z"
+    },
+    "story/20261106-joined-loading-polish-column-named-null-error-fewer": {
+      "key": "MOMO-297",
+      "id": "95df29e0-f148-4e89-b4fd-8fa2f3587c2f",
+      "sourceSha256": "8c8145991ed6ace4241cb3cd267ec29a432aa483f8f5608afe0e8653c428f807",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:57Z"
+    },
+    "story/20261106-lock-timeout-and-statement-timeout-of-0s-cannot-disable-the": {
+      "key": "MOMO-298",
+      "id": "e64a2f75-5e81-4ad4-84f4-206e32cf9ca1",
+      "sourceSha256": "438bb3ba36cc98f830a0caaebcbbe5753f4b81ad0ceb573ae8e8f9ff2231709a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:57Z"
+    },
+    "story/20261106-no-warning-for-not-null-with-a-volatile-default": {
+      "key": "MOMO-299",
+      "id": "83042a6b-7bba-4785-87ff-be3de28d54f5",
+      "sourceSha256": "ef6e6dc1093a065a16466ea2a766da97531d1aebc8c84683526a33aea3f43d53",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:57Z"
+    },
+    "story/20261106-no-way-to-accept-an-edited-applied-migration": {
+      "key": "MOMO-300",
+      "id": "858eb2a0-e1e0-46a0-b94b-10458c3e5bb4",
+      "sourceSha256": "3a4ded6d9ca8bf97e84a502e28bd15b7ad1414455ce8dae041ba37f00fe57bb6",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:58Z"
+    },
+    "story/20261106-not-null-staging-refusal-says-populated-table-but-fires-for": {
+      "key": "MOMO-301",
+      "id": "a8c79c98-385e-4094-8939-87f77b7de420",
+      "sourceSha256": "bd76d607874ca848a8f3db74a4dab7ed164bfe313c07af1437dfb045ccb1ccea",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:58Z"
+    },
+    "story/20261106-projections-over-soft-delete-tables-skip-the-deleted-at": {
+      "key": "MOMO-302",
+      "id": "2360ca90-7184-4a71-94de-07e5abfb131d",
+      "sourceSha256": "4f6876155e33f193a64b509de1fcf6e97ec77ccfaacf6dd038958bf82ae68582",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:58Z"
+    },
+    "story/20261106-rename-candidate-exception-skips-staging-for-not-null": {
+      "key": "MOMO-303",
+      "id": "f76bfd35-0654-4585-babe-68629887cb81",
+      "sourceSha256": "cec01db51ea6da9cd110f8170695fc7cc6bb1b7bb040db408cfb213bf2ce09ed",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:59Z"
+    },
+    "story/20261106-staged-not-null-is-never-enforced-after-diff-stage": {
+      "key": "MOMO-304",
+      "id": "d780a8a8-e2d2-4898-8676-054203c8ca72",
+      "sourceSha256": "15412fa89740f41750c370fe4885620e19021cdeb555d4011345c3988e5f3276",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:46:59Z"
+    },
+    "story/20261106-the-momo-destructive-directive-is-never-enforced": {
+      "key": "MOMO-305",
+      "id": "6fd6b67c-9024-47cb-b8bf-ff5dd045c1c2",
+      "sourceSha256": "b27a8bd911ce84ecd9ac587d6f9cbb74a71c1434c36d27617c86b187022bf1f9",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:00Z"
+    },
+    "story/20261107-advisory-xact-lock-helpers-and-for-update-of": {
+      "key": "MOMO-306",
+      "id": "e54b3168-e408-4f26-adda-0ef6c755e111",
+      "sourceSha256": "3a34dc23f848d0d490017bb473216608f34cf6607b857326a89d6db0b2451e73",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:00Z"
+    },
+    "story/20261107-alias-select-list-expressions": {
+      "key": "MOMO-307",
+      "id": "8b5da1a7-d1aa-4344-9b41-7f01afa4d2e0",
+      "sourceSha256": "8edcfb284546938bcbe807d367ae93f87247d3890ca502d28d286ebd9498f7fc",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:00Z"
+    },
+    "story/20261107-declare-serial-and-bigserial-ids": {
+      "key": "MOMO-308",
+      "id": "2e6e0e71-1c7d-463e-937c-094f669fd416",
+      "sourceSha256": "dd52df2eb7a1cfe7e47e75984770d6c3781875c95cf88f71c750cd22d1b330bf",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:01Z"
+    },
+    "story/20261107-docs-versions-architecture-contract-go-floor": {
+      "key": "MOMO-309",
+      "id": "2f3a4a1e-0813-4ed3-ba7e-e203e9d7b481",
+      "sourceSha256": "1bd1db6b94c2333dd058198b7915181791154b796378a138a0df5ecaa821fc39",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:01Z"
+    },
+    "story/20261107-expression-helpers-coalesce-cast-string-functions": {
+      "key": "MOMO-310",
+      "id": "b9f0f110-da7e-497f-83c0-c6067ec45550",
+      "sourceSha256": "6b514202db4c144bfcc194954e68a5d716c4219a4d6358944f854e53fcb81be3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:02Z"
+    },
+    "story/20261107-foreign-key-on-a-column-that-is-part-of-a-composite-primary": {
+      "key": "MOMO-311",
+      "id": "23a7b1ff-2de7-49c9-908c-4b56a38856d3",
+      "sourceSha256": "71eebfa1d7bcb625f482a6492c39070c0ea60b5e9191a354c0e249f8a5915f71",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:02Z"
+    },
+    "story/20261107-full-text-search-tsvector-type-and-fts-expressions-30": {
+      "key": "MOMO-312",
+      "id": "51c8dcf3-e629-43e0-a6bd-030f25ca946d",
+      "sourceSha256": "dc8cc26422c7d5d266c2f9353d75c56ba1e3cbda80aafed8dafc5eab4ce20a60",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:02Z"
+    },
+    "story/20261107-ids-go-side-id-generators-cuid-uuid-ulid-declared-in-the": {
+      "key": "MOMO-313",
+      "id": "d7c50f1f-53f9-438d-a784-fcb8e5450b90",
+      "sourceSha256": "9f86777844540eb63ca78baa768c7c125bbea514f547dc757f79034e63b0fd54",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:03Z"
+    },
+    "story/20261107-insert-select": {
+      "key": "MOMO-314",
+      "id": "a09f719a-92b0-4517-bfca-10fa01e96bb2",
+      "sourceSha256": "e64db7e6dbf51e4d61f241ff0264fca93f9405633ba4126dc1b79773bef24a29",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:03Z"
+    },
+    "story/20261107-loadcounts-grouped-child-counts-for-many-parents": {
+      "key": "MOMO-315",
+      "id": "2ec08ca0-9f2d-464b-96ac-6a90b6e3b91a",
+      "sourceSha256": "bacc54361703e29dd8ec817e6f38c0a26f7232548b2e343a2acc5190c0389d92",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:03Z"
+    },
+    "story/20261107-migrations-migrate-external-extensions-and-role": {
+      "key": "MOMO-316",
+      "id": "046aa1e3-1dd2-4da7-b926-c6e4683f0178",
+      "sourceSha256": "afabbeb35244f012f018f44686c99df618995d8d00477d4fdcc0146bdef491ea",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:04Z"
+    },
+    "story/20261107-prisma-naming-preset-and-time-time-type-default": {
+      "key": "MOMO-317",
+      "id": "ab021cac-de0c-48d4-9fcb-d7cd2c18d4ab",
+      "sourceSha256": "3e313161cee984a28d146c8446c17e0e02770d4d0d7b12b1f40024b5c25d628b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:04Z"
+    },
+    "story/20261107-refactor-comparison-methods-and-errors": {
+      "key": "MOMO-318",
+      "id": "edcab545-2e73-492b-90b0-3314e36a640b",
+      "sourceSha256": "e90c881a7137b617241adddaed0367ccc517e0508e0df4eaa93b71746a76b1ba",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:05Z"
+    },
+    "story/20261107-refactor-insert-and-select-rendering": {
+      "key": "MOMO-319",
+      "id": "793146d0-9d1d-4f2e-b862-1bc6cdda351f",
+      "sourceSha256": "bcb453259a3b3e0038b65d468322f864f0c86394eb9339c7506b89929b7acaee",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:05Z"
+    },
+    "story/20261107-refactor-migrate-diff-objects": {
+      "key": "MOMO-320",
+      "id": "800259bb-096b-4a96-9808-8e2d5e6e3161",
+      "sourceSha256": "74f6951e1f39d84154ecdcc6095a372f89b9a9180bd3b88cb3ed990c4c48d398",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:05Z"
+    },
+    "story/20261107-sec-driver-redaction-sensitive-args-simple-protocol": {
+      "key": "MOMO-321",
+      "id": "332e6a38-7078-4171-9477-bb75ff3458bc",
+      "sourceSha256": "6bc0317f3303d2b13d0a5105b907befdb155b1738177959cd1983a0b7db800e2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:06Z"
+    },
+    "story/20261107-sec-expr-like-escape-and-in-cap": {
+      "key": "MOMO-322",
+      "id": "55603376-c911-47e5-8f22-7f93f8a93362",
+      "sourceSha256": "10d513efc3fc7ca504cccaec9729d1e6386754c14315e5f0f8b041197acba523",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:06Z"
+    },
+    "story/20261107-sec-migrate-history-qualification-tls-warning": {
+      "key": "MOMO-323",
+      "id": "f80ca4de-9181-444f-8cec-6e678f49849f",
+      "sourceSha256": "9787d0afc4d629c075c9bcdcdcce1e5262d08d4abb9c45614c0297bed2010c59",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:06Z"
+    },
+    "story/20261107-tests-consolidate-review-round-files": {
+      "key": "MOMO-324",
+      "id": "24b9c519-7461-4996-bfc2-b7248ba00b56",
+      "sourceSha256": "2c4f8bf53891ca0e8e3d4c40bd3fd3c52c42664a5ad5e6ebde7dd13f0abcf43d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:07Z"
+    },
+    "story/20261107-tests-integration-convention-and-fuzz": {
+      "key": "MOMO-325",
+      "id": "96e35772-0c4f-4eef-92f1-48bc7c89c36f",
+      "sourceSha256": "0906ac966d3a501008dcc9be9be5a20b8ced3078b9ef867f20bf42306ef694b6",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:07Z"
+    },
+    "story/20261107-tuple-result-rows": {
+      "key": "MOMO-326",
+      "id": "030fbb7c-e258-49ac-ad4a-628d63ce7d7f",
+      "sourceSha256": "f4a7fbd7c3f2b7a340109b36c015d3dc37c317f4eb39ce30cdce2fcc60a71df0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:07Z"
+    },
+    "story/20261107-typed-date-time-expressions-and-joinsql": {
+      "key": "MOMO-327",
+      "id": "24621406-ec9a-46db-a133-a52727f4c245",
+      "sourceSha256": "e1a281cd2cf2239ff1e26635565afc44248c25e7b94ef9948b2ed4810903f3e1",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:08Z"
+    },
+    "story/20261107-typed-expressions-substr-case-arithmetic-current-schema": {
+      "key": "MOMO-328",
+      "id": "0d8bd0f4-0c06-4da3-8a54-a35f24ec94e5",
+      "sourceSha256": "97528ededcc5f3e8c1def2d6ea108cd8de5f4b9c9314fc32f48e46ec3a545f8d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:08Z"
+    },
+    "story/20261107-typed-json-operators-for-types-json-columns-issue-38": {
+      "key": "MOMO-329",
+      "id": "ab35e85c-15e9-4140-a96e-516f88c344ed",
+      "sourceSha256": "ef4f49664042f13db83f7355600883b84948cf18842c1e9e6d8607b85902482c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:09Z"
+    },
+    "story/20261107-vector-support-dimensionless-vector-columns": {
+      "key": "MOMO-330",
+      "id": "00263b38-0ae9-40a6-a54c-d0d7140aa7ab",
+      "sourceSha256": "6deec1106939771325e2b02b602b2881491d2055eca2e72ed4ff099eea76db2d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:09Z"
+    },
+    "story/20261108-add-obs-package": {
+      "key": "MOMO-331",
+      "id": "19c08e34-401b-46b1-b411-4f0c66bcaee8",
+      "sourceSha256": "1920c427e17ce919d5219865416379273bbf24c3e458ec9aeacc65d0db689719",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:09Z"
+    },
+    "story/20261108-aggregate-order-by-within-group-string-agg-jsonb-agg": {
+      "key": "MOMO-332",
+      "id": "47206c79-aea7-4aac-b2ec-c775088aa0a9",
+      "sourceSha256": "cbc02a4ae5793b6a74bbee1669a2f7c0d9fddf096dce1e7bea13d355cc3a53d8",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:10Z"
+    },
+    "story/20261108-apidiff-docs-gate": {
+      "key": "MOMO-333",
+      "id": "75842b98-7152-4831-8780-cfd37f1e52aa",
+      "sourceSha256": "d4f3ec9ee29ac5a76e3d341a111bddc7606ad618c1d0ad1c5440a7a4c90a71be",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:10Z"
+    },
+    "story/20261108-architecture-test-internal-and-subpackages": {
+      "key": "MOMO-334",
+      "id": "ba131a15-9539-407b-9e5f-b7f19258e492",
+      "sourceSha256": "c223bb4911cdc1f5e70dbd60146d636786ec1b031078f4b2d70fcd49288e1f17",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:10Z"
+    },
+    "story/20261108-array-columns-and-operators-issue-31": {
+      "key": "MOMO-335",
+      "id": "ccc6adbc-5f9e-4a18-acb9-281a11593380",
+      "sourceSha256": "ef2f091d40717937ccfafc712dc4756e4830440039cd1f896294038d7bb61f44",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:11Z"
+    },
+    "story/20261108-docs-reference-exists-test": {
+      "key": "MOMO-336",
+      "id": "c6fa6eba-13d8-47d5-9256-bcfc965748ec",
+      "sourceSha256": "b38a694e3b10d52ab1c6b5af9927277a0dd9aa3c75e0289df6d2c067abf44ef4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:11Z"
+    },
+    "story/20261108-docscheck-sees-list-indented-go-fences": {
+      "key": "MOMO-337",
+      "id": "a4382e1c-117e-4bfc-904e-54b3729124ea",
+      "sourceSha256": "3f8fb3d714bb8136cccee3498c227162c589d259b61ce4b950cd3a6bcdf66e3a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:11Z"
+    },
+    "story/20261108-export-expression-extension-api": {
+      "key": "MOMO-338",
+      "id": "b59a17fa-8c5d-4cf5-9f3d-a41588fda7aa",
+      "sourceSha256": "a4646f3944f305ce648ad323a660df49e275836ec0e9204ae1a68e13cd9c2a53",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:12Z"
+    },
+    "story/20261108-extract-internal-mechanics": {
+      "key": "MOMO-339",
+      "id": "c2763e45-519a-4a89-961f-f31c5ad87551",
+      "sourceSha256": "1a2092ff3dd19753160f69116b70bb6ffc95e278923dc2725721c1217a1aac78",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:12Z"
+    },
+    "story/20261108-generated-capability-matrix-and-type-table": {
+      "key": "MOMO-340",
+      "id": "06e6cb27-da5c-4a08-9a05-91b5c04a3c6f",
+      "sourceSha256": "b10bbfe2028b486e4d7ffdcd164f045e6ea4f7a2d656b92b02f424a06c9e3688",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:13Z"
+    },
+    "story/20261108-go-migrations-recorded-in-history": {
+      "key": "MOMO-341",
+      "id": "71fdc9f6-0d22-4708-8a6b-5a65c8e962c3",
+      "sourceSha256": "8cf1bb25d24bccd1fa211f106cb785de73943844b6d49d904d2cd9bf23acfc21",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:13Z"
+    },
+    "story/20261108-introspect-config-and-rerun-for-generate-from-db": {
+      "key": "MOMO-342",
+      "id": "e5e50f40-1d0d-40d4-b645-258e4fb9e2cd",
+      "sourceSha256": "f99557a4716a2d7e227b8fd9a445d047b45789933366d2629f935dfc585956f3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:13Z"
+    },
+    "story/20261108-momotest-assertsql-fixtures-sqlite-assertusesindex": {
+      "key": "MOMO-343",
+      "id": "cee2ecad-22b6-4391-9d1d-64d4a3db100b",
+      "sourceSha256": "48f5bf05f4a2820d9105da592904b8a9736290d4b3fc044eda89a336e997b79e",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:14Z"
+    },
+    "story/20261108-move-advisory-package": {
+      "key": "MOMO-344",
+      "id": "4161dd64-72d5-4b4b-82d1-d009ecaf50f3",
+      "sourceSha256": "b7bf5ff47e509765d4cb272b57d5dd2bb0e199a8dfcb13c7fe70c8d61a54aba2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:14Z"
+    },
+    "story/20261108-move-agg-package": {
+      "key": "MOMO-345",
+      "id": "d2450cbe-0aad-47e6-813b-46d0c2f64bd6",
+      "sourceSha256": "0d6f32c983d5a4a4f78a2b19b44c27fc2c02f236a62f6ab895eee377aef17a08",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:15Z"
+    },
+    "story/20261108-move-arrayop-package": {
+      "key": "MOMO-346",
+      "id": "1a8d5212-caeb-424f-9bb9-29d0ac579305",
+      "sourceSha256": "b79eb721bfb23d81a42fecd0dc764dbbbf76719368971ac7c2c36ec47ae92d2b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:15Z"
+    },
+    "story/20261108-move-fts-package": {
+      "key": "MOMO-347",
+      "id": "30fc1f2e-6e35-40ac-b2ce-848ee2f52699",
+      "sourceSha256": "0cbb50eda11ba1ad1b7071cc02daf2449d6f920e6223d758f62ea8d83129858d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:15Z"
+    },
+    "story/20261108-move-jsonop-package": {
+      "key": "MOMO-348",
+      "id": "531dd83c-fdd7-46a4-8f74-c68439e80be8",
+      "sourceSha256": "619594887c15848fe694f523e3f47c60bdef1a0e439680b6b2833ccb5ead485c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:16Z"
+    },
+    "story/20261108-move-sqlfn-package": {
+      "key": "MOMO-349",
+      "id": "3fda82e5-36de-405f-8d96-ad65602b0312",
+      "sourceSha256": "98f434653923b9858596d3fce0d7e67a42b06fbbad6b10b446d938cacbfb9d17",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:16Z"
+    },
+    "story/20261108-move-timeop-package": {
+      "key": "MOMO-350",
+      "id": "cb0df763-4003-4712-9a2c-26aa4bb7a0d3",
+      "sourceSha256": "e02c2dfa829700813641d0006eac5391c22c617f154c2961dab49c051c8321c2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:18Z"
+    },
+    "story/20261108-move-vecop-package": {
+      "key": "MOMO-351",
+      "id": "66293567-72d3-4cea-8584-6ad72d0d706d",
+      "sourceSha256": "eecbeeb4011ecc3c1c0049ef43d260d00f9ab27f9209e4e7929588f4262e5d0c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:18Z"
+    },
+    "story/20261108-move-vecsearch-package": {
+      "key": "MOMO-352",
+      "id": "54ad9b22-1881-4781-8f5b-d7b56bb4baa9",
+      "sourceSha256": "e89205c51ed3bfd31fdbd774efc8f15b7ecf4525a6c90b0cb2b6fe090632ac3f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:19Z"
+    },
+    "story/20261108-raw-sql-postgres-dollar-placeholders": {
+      "key": "MOMO-353",
+      "id": "014c8fc3-9472-4704-82e2-43a46ccabcc0",
+      "sourceSha256": "bbe2352d5680761afd553e18518e057670e8f8e6460c1dbb1cc236ef4b721966",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:19Z"
+    },
+    "story/20261108-repocheck-file-prefix-guard": {
+      "key": "MOMO-354",
+      "id": "b470b547-1465-41b7-a194-f045fe5a4864",
+      "sourceSha256": "4c0222f18e5ba7335c0371d8e056e880e8e44c65d06ef5475e38d824d965562c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:20Z"
+    },
+    "story/20261108-root-file-prefix-rename": {
+      "key": "MOMO-355",
+      "id": "9ce10884-79f7-4ca7-a0ea-665342171a52",
+      "sourceSha256": "0109b725ee0608c1a805e57204e9ac765ee03c0e0edad2456ca82eb331084ff0",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:20Z"
+    },
+    "story/20261108-sqlite-json-and-time-operators-live": {
+      "key": "MOMO-356",
+      "id": "52aa0268-aeb9-47aa-9994-a92319ca9a2f",
+      "sourceSha256": "0231ad9aafe48cb618bbed50d8ec622438d533c2b4a88251f6c5f76310f3100c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:20Z"
+    },
+    "story/20261108-stale-docs-sweep": {
+      "key": "MOMO-357",
+      "id": "d949fe83-1092-46ec-b164-4abcd1ada816",
+      "sourceSha256": "f973d00a3cde2c2bf7115ebb2767d1315da0f0ab619b40a24756e6f1e7e3b1c2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:21Z"
+    },
+    "story/20261108-tx-setup-hook-and-implicit-transactions-for-rls": {
+      "key": "MOMO-358",
+      "id": "64c0956d-2df1-4725-b3c4-9675e27c1ab8",
+      "sourceSha256": "06a4be6c678c92acd181649223ba30b3f14f4d95ce44c451b92a68b6af2f4db2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:21Z"
+    },
+    "story/20261108-upgrade-guide-for-the-breaking-imports": {
+      "key": "MOMO-359",
+      "id": "08e709fb-8cdb-4ea2-b1d3-6d5b3b8459a6",
+      "sourceSha256": "07a8d81a4e27efe47db7057262adf0cf96108b7d86cf0a0ab87ffbdcc733e1aa",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:22Z"
+    },
+    "story/20261108-version-string-single-source-test": {
+      "key": "MOMO-360",
+      "id": "c7f1d457-da40-4a30-a973-56a0ba811293",
+      "sourceSha256": "f56edfad02cf010a2d22edfab16c55ed3955c9ff649b31303ca9ff726b57e017",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:22Z"
+    },
+    "story/20261109-docscheck-unqualified-identifiers-must-resolve-in-the-root": {
+      "key": "MOMO-361",
+      "id": "f4e279d4-04fa-4cf8-8a5c-48691043e98e",
+      "sourceSha256": "dfc02306d8fcc0a818a456a34f2d1ea3ebdf4264fc8dbd9f89c0f181a675aa01",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:22Z"
+    },
+    "story/20261109-guard-repo-file-names-against-windows-invalid-paths": {
+      "key": "MOMO-362",
+      "id": "5af26279-ca57-4c28-9e02-1dd85a3b5a34",
+      "sourceSha256": "352ab50a174e595736de42f14bbcf6d57f5d6e73cc2203d4d9c30ed64118894a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:23Z"
+    },
+    "story/20261110-cli-package-is-not-covered-by-the-reference-and-apidiff-checks": {
+      "key": "MOMO-363",
+      "id": "92946b94-d807-4826-86f4-37ba0a200a5c",
+      "sourceSha256": "0c2a7b59724ea56fd65c334725685559c756265b32ca166d0ce4b03d08ed7268",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:23Z"
+    },
+    "story/20261110-composite-foreign-keys": {
+      "key": "MOMO-364",
+      "id": "aa5445fc-2c89-422d-9502-e23136a8f5e3",
+      "sourceSha256": "62a63041b69697eb21faa2b7dc84132fcc3ec7b7ea215bca53bfb1f71d50e0e7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:24Z"
+    },
+    "story/20261110-dbdefault-tag": {
+      "key": "MOMO-365",
+      "id": "7fb8d151-6cce-43ca-b6c1-b318dc13f73f",
+      "sourceSha256": "18798d09be97220008c3515a814bbbccd9c709ef7c3bd0a1b01b4a67a22979a6",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:24Z"
+    },
+    "story/20261110-dml-from-using-cte": {
+      "key": "MOMO-366",
+      "id": "cf9593f5-3a25-4793-b4f1-5e17764988ec",
+      "sourceSha256": "663e3b43594026d3849dba22139b3790c7eef60b932b385884cc4fad5681d640",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:24Z"
+    },
+    "story/20261110-flaky-testfilteredanniterativescan": {
+      "key": "MOMO-367",
+      "id": "779eb1ea-167e-4a4f-b038-4a851e941898",
+      "sourceSha256": "e80ae9884cd6d237d0519c2eba6d5356e5ef2a8e4f007c0dc0f38f1e5b9e2f7f",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:25Z"
+    },
+    "story/20261110-fromdb-dbdefault-for-every-default": {
+      "key": "MOMO-368",
+      "id": "53477a28-97bb-4a2a-a09c-272ba07d09ff",
+      "sourceSha256": "86457cd818c42f017cfe9cfe47a6ed1e6f41878a27e34c2bb77d9b8fc4c83805",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:25Z"
+    },
+    "story/20261110-fromdb-functions-only-those-modeled-tables-use": {
+      "key": "MOMO-369",
+      "id": "bc0907e3-7d24-4ecd-85e6-457af4162641",
+      "sourceSha256": "eb7e7e332ead59eed52efa20c739a99787179b845b875e72d478c6beddc62124",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:25Z"
+    },
+    "story/20261110-fromdb-introspect-only-include-list": {
+      "key": "MOMO-370",
+      "id": "6f1c7725-ebff-423b-888f-527195479aba",
+      "sourceSha256": "f30da8b303833b34cd9b6b190f987e077840895090f0a6bb7e1375a9b1bc672c",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:26Z"
+    },
+    "story/20261110-gen-one-primary-key-lookup-and-no-redundant-schema-guards": {
+      "key": "MOMO-371",
+      "id": "abbdb019-391a-4825-bd1e-094bb5e43651",
+      "sourceSha256": "1c1b6f06ef50348cc8b92cb15464ed2ef689fe09e4254f10201adda93f8b2388",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:26Z"
+    },
+    "story/20261110-gen-tsvector-and-stale-gen": {
+      "key": "MOMO-372",
+      "id": "0c975319-3de3-410b-987c-9f77c7ab8730",
+      "sourceSha256": "89927986a9fc8f31349aca630a9af1655be26065236efeaa5c0e6a255947cf12",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:27Z"
+    },
+    "story/20261110-generated-always-identity": {
+      "key": "MOMO-373",
+      "id": "f5b3ffd8-c57f-4047-be39-beb30af2b3fe",
+      "sourceSha256": "ad2a478d1588be3e0bef6dfe66bc7ada94a262122cd1bbae9a302d9a1b8057df",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:27Z"
+    },
+    "story/20261110-google-uuid-without-type-tag": {
+      "key": "MOMO-374",
+      "id": "75f839c0-7105-4923-8b8f-d6073609de72",
+      "sourceSha256": "415efc8b48477d82237ecace11bf82aff6cedb523334eddfee2e27670979134a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:27Z"
+    },
+    "story/20261110-locks-advisory-clock": {
+      "key": "MOMO-375",
+      "id": "2a263d0e-5f05-40b8-936a-3a0df476b869",
+      "sourceSha256": "2b072d9e6fe7e8b5d09a967813ea6439a109fae085f28d17b31f060e9c5c1732",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:28Z"
+    },
+    "story/20261110-query-registry": {
+      "key": "MOMO-376",
+      "id": "434dc117-3e95-499b-a931-ddaf26f2d4ce",
+      "sourceSha256": "ceb448575d8fc0854f4b395b43e6432256c2e4533287426436a8dae0d3f56b7d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:28Z"
+    },
+    "story/20261110-raw-multi-column-query": {
+      "key": "MOMO-377",
+      "id": "d26aab9f-8515-4dc9-9b44-a6e373f9baf1",
+      "sourceSha256": "de016c53b866d6cd0a154c2b1c5f8d06dbca25e91cc587a8f94a2753f0f241fc",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:28Z"
+    },
+    "story/20261110-raw-query-into-plain-struct": {
+      "key": "MOMO-378",
+      "id": "5802f8ab-1abb-45a0-834c-0abaa766f942",
+      "sourceSha256": "2e5692857fd744f519157961deca6801402aa1c786a902d1f158812c0ebcacda",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:29Z"
+    },
+    "story/20261110-registry-insert-sql-depends-on-values": {
+      "key": "MOMO-379",
+      "id": "5b520c8b-c050-4d20-8b3a-7a43e1addd64",
+      "sourceSha256": "990cb56ee211cd0c1afd954ac8ce6c5884d4b973c32692c18879fe7e9f3af5c7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:29Z"
+    },
+    "story/20261110-schema-trigger-fkname-pkorder": {
+      "key": "MOMO-380",
+      "id": "c5f19b98-d280-4ac5-ad2c-0bba5b161c33",
+      "sourceSha256": "589ee281be2127b6abc3584525d1e4debf4dfaa5f16c17be883e784af0b194d8",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:29Z"
+    },
+    "story/20261110-testapplycancelledstillunlocks-races-the-server-releasing-a": {
+      "key": "MOMO-381",
+      "id": "e49deb96-f7b4-4834-8690-9a55c21cfd59",
+      "sourceSha256": "206bae565588f95386dea902f873cdd8987976e906eef13852d6725788b9eb73",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:30Z"
+    },
+    "story/20261110-unique-expression-indexes": {
+      "key": "MOMO-382",
+      "id": "c726f7b8-ba3a-473e-9acc-f6925af66a9a",
+      "sourceSha256": "dcd4586ced60348769fb15869d462b72c434de28d0cdb0758f50cdfee5c92a18",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:30Z"
+    },
+    "story/20261110-using-or-from-guard-accepts-an-or-with-one-branch-off-the": {
+      "key": "MOMO-383",
+      "id": "2241f939-299a-4381-8366-df2392732f48",
+      "sourceSha256": "b8b108f93b74381045548d6c72dd7ec7f59c9026874a37c3f5a7b068e2e88777",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:31Z"
+    },
+    "story/20261110-uuid-array-mapping": {
+      "key": "MOMO-384",
+      "id": "0c0bbf5c-8341-4d66-8b5e-1a7b77637948",
+      "sourceSha256": "ba09f05dba6e5ec636960b30a0b9077f1a10f78f1189db013c06a82ba242a8e4",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:31Z"
+    },
+    "story/20261110-write-returning-one-row-helper": {
+      "key": "MOMO-385",
+      "id": "af6e1eeb-b4d2-4338-87a7-469f90904673",
+      "sourceSha256": "2ffab3986a54f16cdbf6fc1c9a01883bbfff07625b3d7947419607ff4a7c4565",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:32Z"
+    },
+    "story/20261111-advisory-shared-locks-are-missing": {
+      "key": "MOMO-386",
+      "id": "e38a1877-7fc8-415d-aacb-a3cfbbdec1ae",
+      "sourceSha256": "2dcb0124b57c71725cbd0b4e907a2d94685e0ffe65d9abf3e7b89cb87dde7027",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:32Z"
+    },
+    "story/20261111-dbdefault-no-way-to-write-false-or-0-to-a-non-zero-default": {
+      "key": "MOMO-387",
+      "id": "52117bce-c880-4952-acec-822c4ab17170",
+      "sourceSha256": "56b04cbecc69570f95c1ba39a902ffe679301bfac8178cb48592a47261efb6dd",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:32Z"
+    },
+    "story/20261111-expression-gaps-row-value-comparison-div-current-date": {
+      "key": "MOMO-388",
+      "id": "4310cb92-cf6b-4b8a-81f4-20b1b6d0b8c0",
+      "sourceSha256": "2a22388fc46a050ed5e5feafa141857e8020c2ea484d87c8686dd160be8508b2",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:33Z"
+    },
+    "story/20261111-from-db-writes-the-inverse-has-many-and-has-one": {
+      "key": "MOMO-389",
+      "id": "61b58232-8c25-4bd6-aafa-f564a4d941ec",
+      "sourceSha256": "3d008fdf4bbec070040d77d3245861ab78d37dd3a65da58e531b2192bf812cd5",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:33Z"
+    },
+    "story/20261111-fromdb-models-stored-generated-columns-as-read-only-fields": {
+      "key": "MOMO-390",
+      "id": "33a319fb-7f69-4ad4-9bbf-3e658c1fc2d0",
+      "sourceSha256": "b4c1443ace47743aa6fc8a8a0823577715f01bc2b60e989858d3aa49eb13dfc5",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:33Z"
+    },
+    "story/20261111-fromdb-names-singular-ss-tables-clas": {
+      "key": "MOMO-391",
+      "id": "160677a8-eefe-4c65-b9e8-dc4cb1bab0e6",
+      "sourceSha256": "9d356ce60c0c5634550925ed4f9006d5aa5595b7c53d0c2c80bf1a810f398d3d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:34Z"
+    },
+    "story/20261111-fromdb-objects-of-unmodeled-tables-land-on-the-first-model": {
+      "key": "MOMO-392",
+      "id": "86d2dee7-b52a-4395-a95c-393670f3da7d",
+      "sourceSha256": "5880e31af22da503cd2828cf3c9b5059706465659e2f6757220fc2838ff74d49",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:34Z"
+    },
+    "story/20261111-fromdb-singularizer-names-table-releases-as-releas": {
+      "key": "MOMO-393",
+      "id": "e710815d-c8f8-4102-8f6b-7d5a3b6551c0",
+      "sourceSha256": "6e0525df687f2dcf9700f0a6f92f45ceddc6ebee02568d3fccab2dd5b114238d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:35Z"
+    },
+    "story/20261111-generated-api-input-output-schemas-and-onerror-hook": {
+      "key": "MOMO-394",
+      "id": "a6d6e6aa-e679-473e-9528-c6dbaab355ba",
+      "sourceSha256": "926fb65acd6c3e8d9428eaa8d105c9a47e6c032162fe73f63adcf57531d0d522",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:35Z"
+    },
+    "story/20261111-history-baseline-replays-transactional-migrations-in": {
+      "key": "MOMO-395",
+      "id": "15ac8969-7649-4784-8773-9549dd5c69a5",
+      "sourceSha256": "745d89cb77e9e0aa888ce27d35372493c5ca9d8c47baa62d82a5f07b8896b67b",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:35Z"
+    },
+    "story/20261111-history-writeimport-output-fails-migrate-validate": {
+      "key": "MOMO-396",
+      "id": "2a275376-a537-40bc-a38c-eb13c0622ffe",
+      "sourceSha256": "a92d3590df1c5dd5f812801ddf14531aa5359d72c20c4eda7254a8ca58b09c66",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:36Z"
+    },
+    "story/20261111-inspect-models-attached-partition-indexes-as-standalone": {
+      "key": "MOMO-397",
+      "id": "4d492571-b955-4750-84f0-5dfbbc550134",
+      "sourceSha256": "479e975faa88d290cfa9dc32bf88fd0e861c4258265059c2fb930c6aec341718",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:36Z"
+    },
+    "story/20261111-jsonop-root-scalar-key-delete-concat-set-with-computed-path": {
+      "key": "MOMO-398",
+      "id": "71edbb6f-420c-4db4-b8c3-8882ff4e108e",
+      "sourceSha256": "361f6045db16d2f7569f1e7c998890a45dfce6c4f2542a64c7a9461e7cc33ac3",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:37Z"
+    },
+    "story/20261111-lateral-unnest-of-a-column-and-distinct-aggregates": {
+      "key": "MOMO-399",
+      "id": "bd1e2bbb-6b48-4ded-bf7b-0e77c7ddde95",
+      "sourceSha256": "49809633cc969110e567a03d4817fe535bb587eab33b93d46478b589ab021b51",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:37Z"
+    },
+    "story/20261111-momo-yaml-as-library-options-and-typed-migrate-state": {
+      "key": "MOMO-400",
+      "id": "bc42c46e-5e03-488b-bfda-a81427412227",
+      "sourceSha256": "569b6ad3b052ba6f6b4e584b5bab7acfcc4019c2d8624e294d535bd6d2b63a89",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:37Z"
+    },
+    "story/20261111-momovet-accepts-a-trusted-sql-marker": {
+      "key": "MOMO-401",
+      "id": "efbb5902-5385-40ed-9de1-7d4a7e23c623",
+      "sourceSha256": "dbb259b75209adb2c37664ebaa7bc8debc70c9a0e18e11106f25b854a07ae0e8",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:38Z"
+    },
+    "story/20261111-naming-tosnake-splits-plural-initialisms": {
+      "key": "MOMO-402",
+      "id": "d60b78cc-d397-481a-b6b3-d85425edd310",
+      "sourceSha256": "261547ec360549e06366d416ce586dc35e316a62b4957334d858673a1dd57367",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:38Z"
+    },
+    "story/20261111-nested-has-and-hasno-reuse-the-alias-momo-r": {
+      "key": "MOMO-403",
+      "id": "30cef196-d10f-46d8-87c1-1781139902e0",
+      "sourceSha256": "6e46ec9be1c9badfbc314b7c394bf5eff73bb367ee2a287a5bd6c4473cda227a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:38Z"
+    },
+    "story/20261111-nullcolumn-setptr-and-eqptr-for-nil-able-values": {
+      "key": "MOMO-404",
+      "id": "6b3b880b-e3ca-4c3a-b969-830a80b72077",
+      "sourceSha256": "d20e9e24903e44bee7530b65e5ad3078bcdc353699288477fd8d2ae83bd3e439",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:39Z"
+    },
+    "story/20261111-order-by-a-predicate": {
+      "key": "MOMO-405",
+      "id": "3a86bda4-9c0f-4b01-9ce3-2d5c6d8026d2",
+      "sourceSha256": "d37de8880809757b08ae98367aa3225109a4fb59b1158799a83fbe7759e4c3fe",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:39Z"
+    },
+    "story/20261111-pgxdriver-has-no-listen-notify-listener": {
+      "key": "MOMO-406",
+      "id": "be5ace89-b7db-4d0b-9466-8608fa9e2065",
+      "sourceSha256": "53f6ce85b277021bccd290eb693111c3ab0943c0e16aa8b42c72556de8473f29",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:39Z"
+    },
+    "story/20261111-plain-struct-query-ignores-the-naming-preset": {
+      "key": "MOMO-407",
+      "id": "12f50b78-d6e6-4629-8f8c-9db7c9e64b8a",
+      "sourceSha256": "2f813abefe38a04c3f8735735f6f049fc7f92f44bb4f2ea66c5f14204549410a",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:40Z"
+    },
+    "story/20261111-rawrows-exposes-the-hooked-cursor-of-a-raw-statement": {
+      "key": "MOMO-408",
+      "id": "b0c96d8f-a2c4-4850-acb6-0b9b542668fb",
+      "sourceSha256": "71c159fc5dbcce10ea1c07853af47a8c61c029116edfbd4174a62e8aea876c23",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:40Z"
+    },
+    "story/20261111-several-from-sources-and-source-returning-columns-on-update": {
+      "key": "MOMO-409",
+      "id": "5403924e-4548-4a6a-9fa1-1042581ba585",
+      "sourceSha256": "422554b4853797b830b3af93fe6e6d2b60c076cbb735cc98b3d5246bcad9f7fd",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:41Z"
+    },
+    "story/20261111-timeop-sub-second-intervals-and-timestamp-difference-are": {
+      "key": "MOMO-410",
+      "id": "d837ef3f-05a6-4fda-8fde-90da94e9e712",
+      "sourceSha256": "8ac7af9996368bdc45576c16c725b9d3a564c4f225dfd13412931aa6925de548",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:41Z"
+    },
+    "story/20261111-types-date-infinity-and-a-numeric-type": {
+      "key": "MOMO-411",
+      "id": "b53b5fd4-6399-4f67-bb92-0d56da2847ce",
+      "sourceSha256": "9377c17b4c5bc935698a4a2823470a726396ed2cb54edc606333d28a6e8bf9c7",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:42Z"
+    },
+    "story/20261111-union-members-cannot-have-order-by-or-limit-and-a-union": {
+      "key": "MOMO-412",
+      "id": "335a5136-632b-4c31-8f42-8654c0e16177",
+      "sourceSha256": "ac37a2bd4482290ede799b8e3130e1887bbe360b8720c56a94a3b14f3fcf83e1",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:42Z"
+    },
+    "story/20261111-virtual-generated-columns-read-as-stored-on-mysql-and-sqlite": {
+      "key": "MOMO-413",
+      "id": "f8406636-2853-4a85-b0a0-ed5a15f83e52",
+      "sourceSha256": "e98b3baf3b64e5cedff0f6d18d9720fc21b786b4848069a5af34008bc2c23646",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:42Z"
+    },
+    "story/20261116-publish-a-bench-reference-run": {
+      "key": "MOMO-414",
+      "id": "24cabe90-83ec-4684-aca9-50b07d4d76dc",
+      "sourceSha256": "17f68bfc00d2192d3d30b62603669d8c16a0b728228ff1d23683a4a8a88fe65d",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:43Z"
+    },
+    "todo/20261105-migrate-diff-review-follow-ups-from-story-086": {
+      "key": "MOMO-415",
+      "id": "efdaa805-d840-497c-9bd9-62a634e41b95",
+      "sourceSha256": "6608952023d894ce4176372caa1e64ceab049f8327d633e765c4c083d19d3194",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:43Z"
+    },
+    "todo/20261105-migrate-intermittent-integration-failure": {
+      "key": "MOMO-416",
+      "id": "8539b90a-1f79-4d1b-a89e-25960ebb61a9",
+      "sourceSha256": "e607d1d22357a59dbf7728355d2d0d21a3297791656ca655f3d78b992729e423",
+      "state": "complete",
+      "done": ["create", "criteria", "states", "transitions", "evidence"],
+      "sentAt": "2026-12-07T07:47:43Z"
+    }
+  }
+}
