@@ -42,10 +42,10 @@ Decided design (`.procoder/ask/decisions.md`, "Issue #8"): released as v0.2.0.
       `DoNothing` and `DoUpdate`; it needs a conflict target (no columns gives
       `ErrValidation`).
 - [x] `InsertQuery[T].Where(preds ...)` after `DoUpdate` (and on `Upsert[T]`,
-      whose default update set it keeps) renders `DO UPDATE SET ... WHERE
-<preds>`, with columns qualified by the table name so they mean the
-      existing row; calling it without a `DoUpdate` action gives
-      `ErrValidation`.
+      whose default update set it keeps) renders
+      `DO UPDATE SET ... WHERE <preds>`, with columns qualified by the table
+      name so they mean the existing row; calling it without a `DoUpdate`
+      action gives `ErrValidation`.
 - [x] `Column[T].Excluded()` (and the vector column equivalent) is an
       expression usable in predicates, rendering `EXCLUDED.<col>`.
 - [x] Integration test (PostgreSQL): the lease case. Holder A takes the lock

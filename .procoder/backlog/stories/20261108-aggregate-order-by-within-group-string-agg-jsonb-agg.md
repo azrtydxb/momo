@@ -3,7 +3,7 @@
 Status: done 2026-11-08
 Created: 2026-11-08
 Epic: momo-05-writes-queries
-Sprint: 005
+Sprint: -
 
 ## Description
 

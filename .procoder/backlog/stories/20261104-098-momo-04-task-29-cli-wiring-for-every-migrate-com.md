@@ -30,6 +30,25 @@ Implements plan momo-04-migrations Task 29: CLI wiring for every migrate command
 - Ticked, `TestWindowsPaths` (2026-11-05): decision was to follow the plan, so migrations may live in nested directories. `Discover`, `ComputeSum`, `VerifySum` and `AppendSum` now walk the tree with `fs.WalkDir`, with slash-separated paths, the root `momo.sum` skipped, and files ordered by version. The second subtest is restored as written in the plan (it asserts `archive/2026/20260101000000_init.up.sql` is recorded); only the file modes are the gosec-clean 0o750 and 0o600. It failed first (nested file not recorded) and passes now: `go test ./cmd/momo -run TestWindowsPaths -count=1 -v` is PASS for both subtests, and `GOOS=windows go vet ./cmd/momo/` is clean. Added tests: `TestDiscoverWalksNestedDirectoriesOrderedByVersion`, `TestDiscoverRejectsVersionInTwoDirectories`, `TestSumWalksNestedDirectories`, and the integration test `TestMovingAppliedMigrationIntoArchiveKeepsHistory` (apply, move into archive/2026, refresh momo.sum: Plan and Status show nothing pending, the checksum gate passes).
 - NOT ticked, S-10: wired diff, plan, apply, status, validate [--db], baseline, drift and resolve with exit codes 0/1/2/3. `rebase`, `lint`, `rollback` and `new --custom` have no engine support yet [update 2026-11-08: `new --custom` now has it, see the section at the end] (Engine.Rebase, Engine.Lint, down migrations and custom-migration creation do not exist) and return exit 2 "not available yet"; the plan does not explicitly allow that, so the criterion stays open until those engine stories land.
 - NOT ticked, S-26: the windows-latest CI job was not run or changed here.
+- The two review rounds of 2026-11-05 are under "Review history" below.
+
+### `new --custom` (2026-11-08, issue 37)
+
+- `momo migrate new --custom <name>` is built (`Engine.NewCustom`, `cmd/momo/migrate.go`): it writes an empty hand-written up file, a snapshot copied from the latest one and the extended momo.sum. Tests: `TestNewCustomWritesChainedFiles`, `TestNewCustomRefusals`, usage cases in `TestMigrateUsageErrors`. CI run 42410529827 on c2107a55807362186f9eaba839d070654722dfb7 is green.
+- Story stays OPEN: S-10 (every documented command wired) still lacks `rebase`, `lint` and `rollback`, which exit 2 "not available yet" because Engine.Rebase, Engine.Lint and down migrations do not exist; S-26 (Windows job) is also untouched.
+
+### Sprint 7 (2026-11-10)
+
+`lint`, `rollback` and `rebase --onto <dir> [name]` are wired (cmd/momo/migrate.go); only `new --custom` had been before. `notAvailable` is gone.
+
+- [S-10]: `TestCLIContracts`, `TestOfflineCommandsNoDatabase` (validate, lint and rebase never read the database URL), `TestMigrateLintExitCodes` (1 on errors, 0 on warnings and clean), `TestMigrateRollbackAndRebaseNeedTheirInputs` (exit 2 without a URL, without `--onto`, for a missing directory), `TestMigrateRollbackCLI` (integration: exit 1 with no down file and nothing run, then rolled back, pending again, applied anew). Green: ci-agent run 42776939577 on 0dafa15e799e4e052ca9b05bc94eed3b231d421f, all jobs success.
+- Deviations: `rebase --onto` takes a directory only (the plan also allows a version); `lint --db` means "only the pending migrations", there is no row-count rule; the rebase success path is covered by `TestMigrateRebase` at engine level, not through the CLI.
+- [S-26] (2026-11-10), unticked: the windows-latest job of ci.yml runs `go test ./...` (ci.yml dispatch run 42779413962 on 0dafa15e799e4e052ca9b05bc94eed3b231d421f, every job success), which runs `TestWindowsPaths` and the lint and rebase CLI unit tests. That proves the forward-slash half only. The criterion also asks for the SQLite+sqlite-vec packages on that job: their tests need cgo and the `integration` tag and the job runs neither (`go test ./...` without tags, no cgo), so they never run on Windows.
+- Carry reason: S-26 needs a Windows job that runs the SQLite packages (`driver/sqlitepure`, `internal/sqlshared`, or the cgo ones with a toolchain). `.github/workflows/ci.yml` line 144 already runs the pure-Go pair with the integration tag; whether that satisfies the story's wording (the sqlite-vec packages are not in it) needs a decision from the story owner. Carried until then.
+
+## Review history (2026-11-05)
+
+The two review rounds on the first CLI wiring, moved out of Evidence to keep it within the Orbit size limit.
 
 ### Review fixes (2026-11-05)
 
@@ -47,20 +66,6 @@ Implements plan momo-04-migrations Task 29: CLI wiring for every migrate command
 - Symlinks (LOW): `walkFiles` follows a symlink to a file and refuses a symlink to a directory with `migrations: <path> is a symlink to a directory; not supported` (before: `read linkdir: is a directory`, exit 3). Documented in the walk's doc comment and in `momo migrate help`. `TestWalkSymlinks` and `TestMigrateValidateRefusesDirectorySymlink` (validate exit 1 with the problem line; hash exit 3); the check removed fails both.
 - Hash report (INFO): `momo migrate hash` lists `changed:`, `added:` and `removed:` files against the momo.sum being replaced before it writes (nothing on a first run). `TestMigrateHashReportsChanges`; removing the report call fails it.
 - Compatibility note: the dotfile skip of the previous round changes the content of momo.sum compared with sums written before it (dotfiles and dot directories were hashed then). No sum has been published yet, so nothing needs migrating; a directory hashed by an earlier build shows its dotfiles as `removed:` on the next `momo migrate hash`.
-
-### `new --custom` (2026-11-08, issue 37)
-
-- `momo migrate new --custom <name>` is built (`Engine.NewCustom`, `cmd/momo/migrate.go`): it writes an empty hand-written up file, a snapshot copied from the latest one and the extended momo.sum. Tests: `TestNewCustomWritesChainedFiles`, `TestNewCustomRefusals`, usage cases in `TestMigrateUsageErrors`. CI run 42410529827 on c2107a55807362186f9eaba839d070654722dfb7 is green.
-- Story stays OPEN: S-10 (every documented command wired) still lacks `rebase`, `lint` and `rollback`, which exit 2 "not available yet" because Engine.Rebase, Engine.Lint and down migrations do not exist; S-26 (Windows job) is also untouched.
-
-### Sprint 7 (2026-11-10)
-
-`lint`, `rollback` and `rebase --onto <dir> [name]` are wired (cmd/momo/migrate.go); only `new --custom` had been before. `notAvailable` is gone.
-
-- [S-10]: `TestCLIContracts`, `TestOfflineCommandsNoDatabase` (validate, lint and rebase never read the database URL), `TestMigrateLintExitCodes` (1 on errors, 0 on warnings and clean), `TestMigrateRollbackAndRebaseNeedTheirInputs` (exit 2 without a URL, without `--onto`, for a missing directory), `TestMigrateRollbackCLI` (integration: exit 1 with no down file and nothing run, then rolled back, pending again, applied anew). Green: ci-agent run 42776939577 on 0dafa15e799e4e052ca9b05bc94eed3b231d421f, all jobs success.
-- Deviations: `rebase --onto` takes a directory only (the plan also allows a version); `lint --db` means "only the pending migrations", there is no row-count rule; the rebase success path is covered by `TestMigrateRebase` at engine level, not through the CLI.
-- [S-26] (2026-11-10), unticked: the windows-latest job of ci.yml runs `go test ./...` (ci.yml dispatch run 42779413962 on 0dafa15e799e4e052ca9b05bc94eed3b231d421f, every job success), which runs `TestWindowsPaths` and the lint and rebase CLI unit tests. That proves the forward-slash half only. The criterion also asks for the SQLite+sqlite-vec packages on that job: their tests need cgo and the `integration` tag and the job runs neither (`go test ./...` without tags, no cgo), so they never run on Windows.
-- Carry reason: S-26 needs a Windows job that runs the SQLite packages (`driver/sqlitepure`, `internal/sqlshared`, or the cgo ones with a toolchain). `.github/workflows/ci.yml` line 144 already runs the pure-Go pair with the integration tag; whether that satisfies the story's wording (the sqlite-vec packages are not in it) needs a decision from the story owner. Carried until then.
 
 ## Reworded 2026-11-11 (user decision)
 

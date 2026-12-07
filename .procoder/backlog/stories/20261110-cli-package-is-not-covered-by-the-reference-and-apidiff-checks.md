@@ -4,7 +4,6 @@ Status: done 2026-11-10
 Created: 2026-11-10
 Epic: -
 Sprint: 007-sprint-7-finish-every-open-backlog-story-auditing-each
-Type: story
 
 ## Description
 
